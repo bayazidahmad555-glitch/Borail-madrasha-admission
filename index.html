@@ -1,167 +1,54 @@
-<!DOCTYPE html>
-<html lang="bn">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ভর্তি ফরম | বড়াইল আল-জামিয়াতুল কুরআনিয়া</title>
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>মাদ্রাসা ভর্তি ব্যবস্থাপনা</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap');
-:root{--green:#12633f;--deep:#083d2a;--gold:#c99a36;--line:#a9b8ae}
-*{box-sizing:border-box}
-body{margin:0;background:#e9efeb;color:#17251d;font-family:'Hind Siliguri',Arial,sans-serif}
-.toolbar{max-width:900px;margin:18px auto 10px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-button{border:0;border-radius:8px;padding:10px 18px;font:600 15px inherit;cursor:pointer;background:var(--green);color:white}
-button.secondary{background:#52645a}
-.sheet{width:210mm;min-height:297mm;margin:0 auto 24px;background:white;padding:12mm 13mm 10mm;box-shadow:0 5px 24px #173c2b22;position:relative}
-.masthead{border:2px solid var(--green);padding:10px 12px 8px;text-align:center;position:relative;background:linear-gradient(white,#f7fbf8)}
-.masthead:after{content:"";position:absolute;left:7px;right:7px;bottom:5px;border-bottom:1px solid var(--gold)}
-.bismillah{font-size:13px;color:var(--green);font-weight:600}
-h1{font-size:22px;line-height:1.35;color:var(--deep);margin:3px 0 1px;font-weight:700}
-.address{font-size:13px;color:#43564a}
-.formtitle{display:inline-block;margin:11px auto 8px;background:var(--green);color:#fff;padding:4px 28px;border-radius:3px;font-size:17px;font-weight:700;letter-spacing:.3px}
-.topline{display:flex;justify-content:space-between;align-items:center;font-size:13px;margin:2px 0 8px}
-.field{display:flex;align-items:end;gap:5px;min-width:0}
-.field label{white-space:nowrap;font-weight:600;font-size:12px}
-.field input,.field select{font:12px 'Hind Siliguri',sans-serif;border:0;border-bottom:1px dotted #687b6e;outline:0;min-width:0;flex:1;padding:1px 3px;background:transparent;color:#17251d}
-input::placeholder{color:#a5afa8}
-.section{margin:8px 0 5px;background:#edf5ef;border-left:4px solid var(--green);padding:3px 8px;color:var(--deep);font-weight:700;font-size:13px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:7px 14px}
-.grid.three{grid-template-columns:1fr 1fr 1fr}
-.full{grid-column:1/-1}
-.photoarea{display:grid;grid-template-columns:1fr 31mm;gap:10px}
-.photo{height:37mm;border:1px dashed #81958a;display:flex;align-items:center;justify-content:center;text-align:center;color:#728178;font-size:11px;overflow:hidden;background:#fafcfb}
-.photo img{width:100%;height:100%;object-fit:cover}
-.inlinechoices{display:flex;gap:13px;align-items:center;font-size:12px}
-.inlinechoices label{display:flex;gap:4px;align-items:center}
-.inlinechoices input{accent-color:var(--green)}
-.addressbox{border:1px dotted #a9b8ae;height:13mm;margin-top:3px}
-.declaration{font-size:11px;line-height:1.55;text-align:justify;margin:9px 0 8px;padding:6px 8px;background:#fafcfb;border:1px solid #dce6df}
-.signatures{display:grid;grid-template-columns:1fr 1fr 1fr;gap:15px;margin-top:13px}
-.sig{text-align:center;font-size:11px}
-.sigline{height:17mm;border-bottom:1px solid #65766b;margin-bottom:4px;position:relative}
-.sigline canvas{width:100%;height:100%;touch-action:none;display:block}
-.sig small{color:#53665a}
-.office{margin-top:12px;border:1px solid #9eb1a4;padding:6px 8px}
-.officehead{font-size:12px;font-weight:700;color:var(--deep);margin-bottom:6px}
-.officegrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
-.seal{height:20mm;border:1px dashed #a9b8ae;display:flex;align-items:center;justify-content:center;color:#85948a;font-size:11px}
-.foot{border-top:1px solid var(--gold);margin-top:9px;padding-top:4px;text-align:center;color:#65766b;font-size:10px}
-@media print{
- @page{size:A4;margin:0}
- body{background:white}
- .toolbar{display:none}
- .sheet{margin:0;width:210mm;min-height:297mm;box-shadow:none;padding:10mm 12mm 8mm;page-break-after:avoid}
- input,select{color:#111!important}
-}
-</style>
-</head>
-<body>
-<div class="toolbar">
- <button onclick="window.print()">PDF ডাউনলোড / প্রিন্ট করুন</button>
- <button class="secondary" onclick="clearForm()">ফরম খালি করুন</button>
-</div>
-<main class="sheet">
- <header class="masthead">
-  <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
-  <h1>বড়াইল আল-জামিয়াতুল কুরআনিয়া কওমী ও এতিমখানা মাদ্রাসা</h1>
-  <div class="address">বড়াইল, নান্দাইল, ময়মনসিংহ</div>
- </header>
- <div style="text-align:center"><div class="formtitle">ছাত্র ভর্তি ফরম</div></div>
- <div class="topline">
-  <div class="field" style="width:45%"><label>ফরম নং:</label><input placeholder="........................"></div>
-  <div class="field" style="width:45%"><label>ভর্তি নম্বর:</label><input placeholder="........................"></div>
- </div>
- <div class="photoarea">
-  <div>
-   <div class="grid">
-    <div class="field"><label>ভর্তির তারিখ:</label><input type="text" placeholder="দিন / মাস / বছর"></div>
-    <div class="field"><label>শিক্ষাবর্ষ:</label><input placeholder="...................."></div>
-    <div class="field"><label>ভর্তিচ্ছু শ্রেণি:</label><input placeholder="...................."></div>
-    <div class="field"><label>শাখা/বিভাগ:</label><input placeholder="...................."></div>
-   </div>
-  </div>
-  <div>
-   <div class="photo" id="photoBox">ছাত্রের ছবি<br>৩৫ × ৪৫ মিমি</div>
-   <input id="photoInput" type="file" accept="image/*" style="font-size:9px;width:100%;margin-top:3px">
-  </div>
- </div>
- <div class="section">১। ছাত্রের ব্যক্তিগত তথ্য</div>
- <div class="grid">
-  <div class="field full"><label>ছাত্রের পূর্ণ নাম:</label><input></div>
-  <div class="field"><label>পিতার নাম:</label><input></div>
-  <div class="field"><label>মাতার নাম:</label><input></div>
-  <div class="field"><label>জন্ম তারিখ:</label><input placeholder="দিন / মাস / বছর"></div>
-  <div class="field"><label>জন্ম নিবন্ধন নং:</label><input></div>
-  <div class="field"><label>জাতীয় পরিচয়পত্র (যদি থাকে):</label><input></div>
-  <div class="field"><label>মোবাইল নম্বর:</label><input type="tel"></div>
-  <div class="field"><label>রক্তের গ্রুপ (যদি জানা থাকে):</label><input></div>
-  <div class="field"><label>জাতীয়তা:</label><input value="বাংলাদেশি"></div>
-  <div class="field"><label>জন্মস্থান:</label><input></div>
- </div>
- <div class="section">২। ঠিকানা ও অভিভাবকের তথ্য</div>
- <div class="grid">
-  <div class="field"><label>গ্রাম:</label><input></div>
-  <div class="field"><label>ডাকঘর:</label><input></div>
-  <div class="field"><label>ইউনিয়ন:</label><input></div>
-  <div class="field"><label>উপজেলা:</label><input></div>
-  <div class="field"><label>জেলা:</label><input></div>
-  <div class="field"><label>অভিভাবকের মোবাইল:</label><input type="tel"></div>
-  <div class="field"><label>অভিভাবকের নাম:</label><input></div>
-  <div class="field"><label>সম্পর্ক:</label><input placeholder="পিতা / মাতা / অন্যান্য"></div>
- </div>
- <div class="field" style="margin-top:7px"><label>বর্তমান ও স্থায়ী ঠিকানা (প্রযোজ্য হলে):</label><input></div>
- <div class="section">৩। পূর্বের শিক্ষাগত তথ্য</div>
- <div class="grid">
-  <div class="field"><label>পূর্বে যে মাদ্রাসায় পড়েছে:</label><input></div>
-  <div class="field"><label>সর্বশেষ জামাত/শ্রেণি:</label><input></div>
-  <div class="field"><label>পূর্বের মাদ্রাসার ঠিকানা:</label><input></div>
-  <div class="field"><label>ছাড়পত্র/সনদ (যদি থাকে):</label><div class="inlinechoices"><label><input type="checkbox"> আছে</label><label><input type="checkbox"> নেই</label></div></div>
- </div>
- <div class="section">৪। আবাসিক সংক্রান্ত তথ্য</div>
- <div class="grid three">
-  <div class="field"><label>ভর্তির ধরন:</label><div class="inlinechoices"><label><input type="checkbox"> আবাসিক</label><label><input type="checkbox"> অনাবাসিক</label></div></div>
-  <div class="field"><label>জরুরি যোগাযোগ:</label><input></div>
-  <div class="field"><label>বিশেষ তথ্য:</label><input></div>
- </div>
- <div class="declaration"><b>অঙ্গীকারনামা:</b> আমি ঘোষণা করছি যে, উপরোক্ত তথ্য আমার জানা মতে সঠিক। মাদ্রাসার নিয়ম-কানুন মেনে চলব এবং ছাত্রকে নিয়মিত পাঠদানের জন্য পাঠাব। কোনো তথ্য ভুল প্রমাণিত হলে মাদ্রাসা কর্তৃপক্ষের সিদ্ধান্ত মেনে নিতে বাধ্য থাকব।</div>
- <div class="signatures">
-  <div class="sig"><div class="sigline"><canvas id="studentSign"></canvas></div>ছাত্রের স্বাক্ষর</div>
-  <div class="sig"><div class="sigline"><canvas id="guardianSign"></canvas></div>অভিভাবকের স্বাক্ষর</div>
-  <div class="sig"><div class="sigline"><canvas id="directorSign"></canvas></div>মুহতামিম সাহেবের স্বাক্ষর</div>
- </div>
- <div class="office">
-  <div class="officehead">শুধুমাত্র মাদ্রাসা অফিসের ব্যবহারের জন্য</div>
-  <div class="officegrid">
-   <div class="field"><label>ভর্তি অনুমোদন:</label><input></div>
-   <div class="field"><label>রেজিস্টার নং:</label><input></div>
-   <div class="seal">মাদ্রাসার সিল</div>
-  </div>
- </div>
- <div class="foot">আল্লাহ আমাদের সন্তানদের দ্বীনি ও নৈতিক শিক্ষায় শিক্ষিত করুন।</div>
-</main>
+*{box-sizing:border-box}body{margin:0;background:#edf2ee;color:#17251d;font-family:'Hind Siliguri',sans-serif}header{background:linear-gradient(120deg,#073b29,#18724a);color:white;text-align:center;padding:16px}header h1{font-size:clamp(19px,3vw,27px);margin:0}header p{margin:2px;font-size:13px}.wrap{max-width:1100px;margin:14px auto;padding:0 12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.stat,.panel{background:white;border:1px solid #d5e1d8;border-radius:11px;padding:12px}.stat{text-align:center}.stat b{display:block;color:#125b3c;font-size:24px}.stat span,.muted{font-size:11px;color:#617267}.actions{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}button{border:0;border-radius:7px;background:#125b3c;color:white;padding:8px 13px;font:600 13px 'Hind Siliguri';cursor:pointer}.alt{background:#58695f}.gold{background:#967020}.layout{display:grid;grid-template-columns:minmax(0,1fr) 275px;gap:12px;align-items:start}.panel{margin-bottom:12px}.panel h2{font-size:15px;color:#073b29;border-bottom:2px solid #e5eee7;padding-bottom:5px;margin:0 0 9px}.formhead{text-align:center;border:2px solid #125b3c;padding:8px;margin-bottom:8px}.formhead h2{border:0;margin:2px;font-size:20px}.arabic{color:#125b3c}.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 10px}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.field{display:flex;align-items:end;gap:4px;min-width:0}.field label{font-size:11px;font-weight:600;white-space:nowrap}input,select,textarea{font:12px 'Hind Siliguri';width:100%;min-width:0;border:0;border-bottom:1px dotted #789080;padding:3px;background:#fbfdfb;outline-color:#7aaf8e}.section{background:#eaf3ec;border-left:4px solid #125b3c;padding:3px 7px;margin:9px 0 6px;font-size:12px;font-weight:700;color:#073b29}.full{grid-column:1/-1}.photoGrid{display:grid;grid-template-columns:1fr 100px;gap:10px}.preview{height:105px;border:1px dashed #8ba092;background:#f8fbf9;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;color:#718277;overflow:hidden}.preview img{width:100%;height:100%;object-fit:contain}input[type=file]{font-size:10px;border:0}.signs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}.sig{border:1px solid #ccd8cf;border-radius:6px;text-align:center;padding:4px;font-size:11px}.sig canvas{width:100%;height:55px;display:block;touch-action:none;border-bottom:1px solid #829388}.rules{height:250px;border:1px solid #ccd8cf;padding:7px;line-height:1.6;resize:vertical}.saved{max-height:230px;overflow:auto}.printRules{display:none}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.row{grid-template-columns:1fr}.three{grid-template-columns:1fr 1fr}.photoGrid{grid-template-columns:1fr 90px}}
+@media print{@page{size:A4;margin:7mm}body{background:white;font-size:9px}.wrap{margin:0;padding:0}.stats,.actions,.side,.noPrint{display:none!important}.layout{display:block}.panel{border:0;padding:0;margin:0}.formhead{padding:4px;margin-bottom:4px}.formhead h2{font-size:16px}.section{margin:4px 0 2px;padding:2px 5px}.row{gap:3px 7px}.field label{font-size:9px}.field input{font-size:9px;padding:1px}.preview{height:68px}.signs{margin-top:6px}.sig canvas{height:34px}.printRules{display:block!important;border:1px solid #aaa;padding:4px;margin-top:5px;font-size:8px;line-height:1.3;white-space:pre-wrap}.formPanel{page-break-inside:avoid}}
+</style></head><body>
+<header><h1>বড়াইল আল-জামিয়াতুল কুরআনিয়া কওমী ও এতিমখানা মাদ্রাসা</h1><p>বড়াইল, নান্দাইল, ময়মনসিংহ · ছাত্র ভর্তি ব্যবস্থাপনা</p></header>
+<div class="wrap"><div class="stats"><div class="stat"><b id="count">০</b><span>মোট সংরক্ষিত ভর্তি</span></div><div class="stat"><b id="last">০০০০</b><span>সর্বশেষ ফরম নম্বর</span></div><div class="stat"><b id="next">০০০১</b><span>পরবর্তী ফরম নম্বর</span></div></div>
+<div class="actions noPrint"><button onclick="newForm()">নতুন ফরম</button><button onclick="saveForm()">তথ্য সংরক্ষণ</button><button class="gold" onclick="window.print()">PDF / প্রিন্ট</button><button class="alt" onclick="backup()">ব্যাকআপ ডাউনলোড</button><button class="alt" onclick="document.getElementById('restore').click()">ব্যাকআপ ফেরত নিন</button><input hidden id="restore" type="file" accept=".json" onchange="restoreData(event)"></div>
+<div class="layout"><main class="panel formPanel"><form id="f" onsubmit="return false"><div class="formhead"><div class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><h2>ছাত্র ভর্তি ফরম</h2><span>শিক্ষাবর্ষ </span><input id="year" value="২০২৭" style="width:70px;display:inline-block"></div>
+<div class="row three"><div class="field"><label>ফরম নং:</label><input id="formNo" readonly></div><div class="field"><label>ভর্তি নম্বর:</label><input id="admissionNo"></div><div class="field"><label>তারিখ:</label><input id="date" type="date"></div></div>
+<div class="section">১। ছাত্রের ব্যক্তিগত তথ্য</div><div class="photoGrid"><div class="row">
+<div class="field full"><label>ছাত্রের পূর্ণ নাম:</label><input id="name" required></div><div class="field"><label>পিতার নাম:</label><input id="father"></div><div class="field"><label>মাতার নাম:</label><input id="mother"></div><div class="field"><label>জন্ম তারিখ:</label><input id="dob" type="date"></div><div class="field"><label>জন্ম নিবন্ধন নং:</label><input id="birth"></div><div class="field"><label>এনআইডি (ঐচ্ছিক):</label><input id="nid"></div><div class="field"><label>ছাত্রের মোবাইল:</label><input id="phone"></div></div><div><div class="preview" id="studentPhoto">ছাত্রের ছবি</div><input type="file" accept="image/*" capture="environment" onchange="photo(event,'studentPhoto')"><span class="muted">ক্যামেরা/গ্যালারি</span></div></div>
+<div class="section">২। ভর্তি ও পূর্বের শিক্ষা</div><div class="row three"><div class="field"><label>জামাত/শ্রেণি:</label><input id="class"></div><div class="field"><label>বিভাগ:</label><input id="dept"></div><div class="field"><label>ধরন:</label><select id="residence"><option>আবাসিক</option><option>অনাবাসিক</option></select></div><div class="field"><label>পূর্বের মাদ্রাসা:</label><input id="previous"></div><div class="field"><label>সর্বশেষ জামাত:</label><input id="previousClass"></div><div class="field"><label>ছাড়পত্র:</label><select id="certificate"><option>নেই</option><option>আছে</option></select></div></div>
+<div class="section">৩। অভিভাবক ও ঠিকানা</div><div class="row"><div class="field"><label>অভিভাবকের নাম:</label><input id="guardian"></div><div class="field"><label>সম্পর্ক:</label><input id="relation"></div><div class="field"><label>অভিভাবকের মোবাইল:</label><input id="gphone"></div><div class="field"><label>গ্রাম:</label><input id="village"></div><div class="field"><label>ডাকঘর:</label><input id="post"></div><div class="field"><label>ইউনিয়ন:</label><input id="union"></div><div class="field"><label>উপজেলা:</label><input id="upazila"></div><div class="field"><label>জেলা:</label><input id="district"></div><div class="field full"><label>বিস্তারিত ঠিকানা:</label><input id="address"></div></div>
+<div class="section">৪। ভর্তি পরীক্ষার নম্বর</div><div class="row three"><div class="field"><label>কুরআন/নাজেরা:</label><input id="quran" type="number" min="0" max="100"></div><div class="field"><label>বাংলা:</label><input id="bangla" type="number" min="0" max="100"></div><div class="field"><label>ইংরেজি:</label><input id="english" type="number" min="0" max="100"></div><div class="field"><label>গণিত:</label><input id="math" type="number" min="0" max="100"></div><div class="field"><label>মোট নম্বর:</label><input id="total" readonly></div><div class="field"><label>পরীক্ষকের মন্তব্য:</label><input id="comment"></div></div>
+<div class="section">৫। মাদ্রাসার সিল ও ছবি</div><div class="row"><div><div class="preview" id="sealPhoto">মাদ্রাসার সিলের ছবি</div><input type="file" accept="image/*" capture="environment" onchange="photo(event,'sealPhoto')"></div><div><div class="preview" id="extraPhoto">অতিরিক্ত ছবি/কাগজ</div><input type="file" accept="image/*" capture="environment" onchange="photo(event,'extraPhoto')"></div></div>
+<div class="signs"><div class="sig"><canvas id="s1"></canvas>ছাত্রের স্বাক্ষর <button type="button" class="alt noPrint" onclick="clearSig('s1')">মুছুন</button></div><div class="sig"><canvas id="s2"></canvas>অভিভাবকের স্বাক্ষর <button type="button" class="alt noPrint" onclick="clearSig('s2')">মুছুন</button></div><div class="sig"><canvas id="s3"></canvas>মুহতামিম সাহেবের স্বাক্ষর <button type="button" class="alt noPrint" onclick="clearSig('s3')">মুছুন</button></div></div>
+<div class="row three" style="margin-top:8px"><div class="field"><label>অনুমোদন:</label><input id="approval"></div><div class="field"><label>রেজিস্টার নং:</label><input id="register"></div><div class="field"><label>অফিস মন্তব্য:</label><input id="office"></div></div><div class="printRules"><b>মাদ্রাসার নিয়ম-কানুন</b><div id="printedRules"></div></div>
+</form></main>
+<aside class="side"><section class="panel"><h2>মাদ্রাসার নিয়ম-কানুন</h2><textarea class="rules" id="rules">১। প্রত্যেক ছাত্রকে মাদ্রাসার সকল নিয়ম-কানুন মেনে চলতে হবে।
+২। পাঁচ ওয়াক্ত নামাজ জামাতের সঙ্গে আদায়ের অভ্যাস করতে হবে।
+৩। নির্ধারিত সময়ে ক্লাসে উপস্থিত থাকতে হবে।
+৪। উস্তাদ ও সহপাঠীদের সঙ্গে আদব ও শিষ্টাচার বজায় রাখতে হবে।
+৫। অনুমতি ছাড়া মাদ্রাসা/আবাসিক এলাকা ত্যাগ করা যাবে না।
+৬। মাদ্রাসার সম্পদ ও আসবাবপত্রের যত্ন নিতে হবে।
+৭। অসুস্থতা বা অনুপস্থিতির কারণ কর্তৃপক্ষকে জানাতে হবে।
+৮। মোবাইল ফোন ব্যবহারে কর্তৃপক্ষের নির্দেশ মানতে হবে।
+৯। নির্ধারিত বেতন ও ফি সময়মতো পরিশোধ করতে হবে।
+১০। শৃঙ্খলাভঙ্গের ক্ষেত্রে কর্তৃপক্ষের সিদ্ধান্ত মেনে চলতে হবে।</textarea><p class="muted">এখানে নিয়ম সম্পাদনা করুন; প্রিন্টেও যুক্ত হবে।</p></section>
+<section class="panel"><h2>সংরক্ষিত ভর্তি তালিকা</h2><div class="saved" id="list">কোনো ভর্তি সংরক্ষণ করা হয়নি।</div></section><section class="panel"><h2>তথ্য সংরক্ষণ সম্পর্কে</h2><p class="muted">তথ্য এই ডিভাইসের একই ব্রাউজারে থাকবে। ব্রাউজারের ডেটা মুছে গেলে তথ্য হারাতে পারে। তাই নিয়মিত ব্যাকআপ ডাউনলোড করে রাখুন।</p></section></aside></div></div>
 <script>
-const photoInput=document.getElementById('photoInput');
-photoInput.addEventListener('change',e=>{
- const f=e.target.files[0]; if(!f)return;
- const reader=new FileReader(); reader.onload=ev=>{
-  document.getElementById('photoBox').innerHTML='';
-  const img=document.createElement('img'); img.src=ev.target.result;
-  document.getElementById('photoBox').appendChild(img);
- }; reader.readAsDataURL(f);
-});
-function setupSignature(id){
- const c=document.getElementById(id),ctx=c.getContext('2d');
- function size(){const r=c.getBoundingClientRect();const d=window.devicePixelRatio||1;c.width=r.width*d;c.height=r.height*d;ctx.scale(d,d);ctx.lineWidth=1.6;ctx.lineCap='round';ctx.strokeStyle='#173d2b'}
- size();let drawing=false;
- function pos(e){const r=c.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]}
- c.addEventListener('pointerdown',e=>{drawing=true;c.setPointerCapture(e.pointerId);const p=pos(e);ctx.beginPath();ctx.moveTo(...p)});
- c.addEventListener('pointermove',e=>{if(!drawing)return;const p=pos(e);ctx.lineTo(...p);ctx.stroke()});
- c.addEventListener('pointerup',()=>drawing=false);c.addEventListener('pointercancel',()=>drawing=false);
-}
-['studentSign','guardianSign','directorSign'].forEach(setupSignature);
-function clearForm(){
- if(confirm('সব তথ্য মুছে ফরমটি নতুন করে শুরু করবেন?')) location.reload();
-}
-</script>
-</body>
-</html>
+const KEY='borail_admission_v3',fields=['year','formNo','admissionNo','date','name','father','mother','dob','birth','nid','phone','class','dept','residence','previous','previousClass','certificate','guardian','relation','gphone','village','post','union','upazila','district','address','quran','bangla','english','math','total','comment','approval','register','office'];
+let data=JSON.parse(localStorage.getItem(KEY)||'[]'),active=null,imgs={};
+const bn=n=>String(n).padStart(4,'0'),digits=s=>String(s).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+function next(){return data.reduce((m,x)=>Math.max(m,parseInt(x.formNo)||0),0)+1}
+function refresh(){let n=data.reduce((m,x)=>Math.max(m,parseInt(x.formNo)||0),0);count.textContent=data.length.toLocaleString('bn-BD');last.textContent=digits(bn(n));nextEl.textContent=digits(bn(n+1));list.innerHTML=data.slice().reverse().map(x=>`<p><button class="alt" style="width:100%;text-align:left" onclick="load('${x.id}')">${safe(x.formNo)} · ${safe(x.name)}</button></p>`).join('')||'কোনো ভর্তি সংরক্ষণ করা হয়নি।'}
+const count=document.getElementById('count'),last=document.getElementById('last'),nextEl=document.getElementById('next'),list=document.getElementById('list');
+function safe(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function clearSig(id){let c=document.getElementById(id);if(c)c.getContext('2d').clearRect(0,0,c.width,c.height)}
+function initSig(id){let c=document.getElementById(id),x=c.getContext('2d'),down=false;function size(){let r=c.getBoundingClientRect(),d=devicePixelRatio||1;c.width=r.width*d;c.height=55*d;x.setTransform(d,0,0,d,0,0);x.lineWidth=1.5;x.lineCap='round';x.strokeStyle='#123d29'}size();c.onpointerdown=e=>{down=true;c.setPointerCapture(e.pointerId);let r=c.getBoundingClientRect();x.beginPath();x.moveTo(e.clientX-r.left,e.clientY-r.top)};c.onpointermove=e=>{if(!down)return;let r=c.getBoundingClientRect();x.lineTo(e.clientX-r.left,e.clientY-r.top);x.stroke()};c.onpointerup=c.onpointercancel=()=>down=false}
+['s1','s2','s3'].forEach(initSig);
+function photo(e,id){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{imgs[id]=r.result;document.getElementById(id).innerHTML='<img src="'+r.result+'">'};r.readAsDataURL(f)}
+function newForm(){f.reset();fields.forEach(id=>{let el=document.getElementById(id);if(el)el.value=id==='year'?'২০২৭':''});formNo.value=bn(next());date.value=new Date().toISOString().slice(0,10);imgs={};[['studentPhoto','ছাত্রের ছবি'],['sealPhoto','মাদ্রাসার সিলের ছবি'],['extraPhoto','অতিরিক্ত ছবি/কাগজ']].forEach(([id,t])=>document.getElementById(id).textContent=t);['s1','s2','s3'].forEach(clearSig);active=null;calc()}
+function calc(){total.value=['quran','bangla','english','math'].reduce((a,id)=>a+(Number(document.getElementById(id).value)||0),0)||''}
+['quran','bangla','english','math'].forEach(id=>document.getElementById(id).addEventListener('input',calc));
+function saveForm(){if(!name.value.trim()){alert('ছাত্রের নাম লিখুন।');return}let o={id:active||String(Date.now()),imgs,signs:{},rules:rules.value};fields.forEach(id=>o[id]=document.getElementById(id).value);['s1','s2','s3'].forEach(id=>o.signs[id]=document.getElementById(id).toDataURL());let i=data.findIndex(x=>x.id===o.id);if(i<0)data.push(o);else data[i]=o;active=o.id;localStorage.setItem(KEY,JSON.stringify(data));refresh();alert('ভর্তি তথ্য সংরক্ষণ হয়েছে।')}
+function load(id){let o=data.find(x=>x.id===id);if(!o)return;active=id;fields.forEach(k=>document.getElementById(k).value=o[k]||'');imgs=o.imgs||{};[['studentPhoto','ছাত্রের ছবি'],['sealPhoto','মাদ্রাসার সিলের ছবি'],['extraPhoto','অতিরিক্ত ছবি/কাগজ']].forEach(([id,t])=>document.getElementById(id).innerHTML=imgs[id]?'<img src="'+imgs[id]+'">':t);['s1','s2','s3'].forEach(id=>{clearSig(id);if(o.signs&&o.signs[id]){let im=new Image();im.onload=()=>document.getElementById(id).getContext('2d').drawImage(im,0,0,document.getElementById(id).width,document.getElementById(id).height);im.src=o.signs[id]}});rules.value=o.rules||rules.value;calc();scrollTo({top:0,behavior:'smooth'})}
+function backup(){let a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify({data,rules:rules.value})],{type:'application/json'}));a.href=u;a.download='madrasa-admission-backup.json';a.click();URL.revokeObjectURL(u)}
+function restoreData(e){let file=e.target.files[0];if(!file)return;let r=new FileReader();r.onload=()=>{try{let o=JSON.parse(r.result);if(!Array.isArray(o.data))throw 0;if(confirm('ব্যাকআপের ভর্তি তথ্য বর্তমান তালিকায় যোগ করবেন?')){let m=new Map(data.map(x=>[x.id,x]));o.data.forEach(x=>m.set(x.id,x));data=[...m.values()];if(o.rules)rules.value=o.rules;localStorage.setItem(KEY,JSON.stringify(data));refresh();alert('ব্যাকআপ ফিরিয়ে আনা হয়েছে।')}}catch(_){alert('ব্যাকআপ ফাইলটি সঠিক নয়।')}};r.readAsText(file)}
+window.onbeforeprint=()=>printedRules.textContent=rules.value;
+newForm();refresh();
+</script></body></html>
