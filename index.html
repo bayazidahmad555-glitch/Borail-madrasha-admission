@@ -1,138 +1,195 @@
-<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ছাত্র ভর্তি ফরম</title>
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>বড়াইল আল-জামিয়াতুল কুরআনিয়া</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap');
-*{box-sizing:border-box}body{margin:0;background:#edf2ee;color:#17251d;font-family:'Hind Siliguri',sans-serif}
-.wrap{max-width:1000px;margin:12px auto;padding:0 10px}.actions{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}
-button{border:0;border-radius:7px;background:#125b3c;color:#fff;padding:8px 13px;font:600 13px 'Hind Siliguri';cursor:pointer}.alt{background:#58695f}.gold{background:#967020}
-.sheet{background:#fff;border:1px solid #d5e1d8;border-radius:10px;padding:14px}
-.masthead{text-align:center;border:2px solid #073b29;border-radius:8px;padding:12px;background:linear-gradient(120deg,#073b29,#18724a);color:#fff;print-color-adjust:exact;-webkit-print-color-adjust:exact}
-.arabic{color:#ffe9a8;font-size:15px}.bigname{font-size:38px;font-weight:700;color:#fff;line-height:1.25}
-.smallname{font-size:18px;font-weight:600;color:#ffe9a8}.addr{font-size:14px;color:#e8f3ec}
-.formtitle{display:inline-block;background:#fff;color:#073b29;padding:3px 26px;border-radius:3px;font-weight:700;margin-top:7px;print-color-adjust:exact;-webkit-print-color-adjust:exact}
-.row{display:grid;grid-template-columns:repeat(2,1fr);gap:7px 12px}.three{grid-template-columns:repeat(3,1fr)}.full{grid-column:1/-1}
-.field{display:flex;align-items:end;gap:4px;min-width:0}.field label{font-size:12px;font-weight:600;white-space:nowrap}
-input,select,textarea{font:13px 'Hind Siliguri';width:100%;min-width:0;border:0;border-bottom:1px dotted #789080;padding:3px;background:#fbfdfb;outline-color:#7aaf8e}
-textarea{border:1px solid #ccd8cf;height:64px;resize:vertical}
-.section{background:#eaf3ec;border-left:4px solid #125b3c;padding:4px 8px;margin:11px 0 7px;font-size:13px;font-weight:700;color:#073b29;print-color-adjust:exact;-webkit-print-color-adjust:exact}
-.photoGrid{display:grid;grid-template-columns:1fr 140px;gap:12px}.preview{width:140px;height:180px;border:1px dashed #8ba092;display:flex;align-items:center;justify-content:center;text-align:center;font-size:12px;color:#718277;overflow:hidden;background:#f8fbf9}
-.preview img{width:100%;height:100%;object-fit:cover}input[type=file]{font-size:10px;border:0}
-.signs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}.sig{text-align:center;font-size:12px}
-.sigbox{height:70px;border:1px dashed #8ba092;display:flex;align-items:center;justify-content:center;color:#718277;overflow:hidden;margin-bottom:3px}.sigbox img{max-width:100%;max-height:100%}
-.panel{background:#fff;border:1px solid #d5e1d8;border-radius:10px;padding:12px;margin-top:12px}.panel h2{font-size:15px;color:#073b29;margin:0 0 8px}
-.saved button{width:100%;text-align:left;margin:3px 0}.muted{font-size:11px;color:#617267}
-@media(max-width:700px){.row,.three{grid-template-columns:1fr}.bigname{font-size:28px}.photoGrid{grid-template-columns:1fr 110px}.preview{width:110px;height:142px}}
-@media print{@page{size:A4;margin:7mm}body{background:#fff}.actions,.panel,.noPrint{display:none!important}.wrap{margin:0;padding:0;max-width:none}
-.sheet{border:0;padding:0}.bigname{font-size:36px}.smallname{font-size:16px}.addr{font-size:13px}.arabic{font-size:14px}
-.masthead{padding:10px}.section{margin:10px 0 6px;padding:4px 8px;font-size:12px}
-.field label{font-size:11px}input,select{font-size:11px;padding:2px}.row{gap:6px 10px}
-.photoGrid{grid-template-columns:1fr 128px}.preview{width:128px;height:165px}
-.sigbox{height:62px}.signs{margin-top:12px}textarea{height:62px;font-size:11px}}
-</style></head><body><div class="wrap">
-<main class="sheet"><div class="masthead"><div class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+*{box-sizing:border-box}body{margin:0;background:#f7f8f3;color:#17251d;font-family:'Hind Siliguri',sans-serif}
+.top{background:#fff;display:flex;justify-content:space-between;align-items:center;padding:10px 16px;border-bottom:1px solid #e3eadf;position:sticky;top:0;z-index:5}
+.top b{color:#0b4d33;font-size:17px}.top small{display:block;color:#5b6b60}
+.pill{background:#7ac74f;color:#073b29;border:0;border-radius:30px;padding:9px 18px;font:700 14px 'Hind Siliguri';cursor:pointer}
+.wrap{max-width:900px;margin:0 auto;padding:14px}
+.hero{text-align:center;padding:26px 10px 8px}.hero h1{font-size:40px;margin:6px 0;color:#12261b;line-height:1.3}
+.hero p{font-size:17px;color:#3d4f44}.welcome{background:#eaf6e3;border:1px solid #d4e8c8;border-radius:14px;padding:14px;margin:16px 0;font-size:16px}
+.apply{display:grid;grid-template-columns:1fr 2fr;border-radius:18px;overflow:hidden;margin:16px 0}
+.apply .l{background:#8fd35f;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:#073b29;padding:24px;text-align:center}
+.apply .r{background:#073b29;color:#fff;padding:24px;text-align:center}.apply .r h2{margin:6px 0;font-size:26px}
+.bigbtn{display:block;width:100%;background:#7ac74f;color:#073b29;border:0;border-radius:30px;padding:14px;font:700 17px 'Hind Siliguri';cursor:pointer;margin-top:12px}
+.card{background:#fff;border:1px solid #e3eadf;border-radius:16px;padding:18px;margin:16px 0}
+.card h2{color:#0b4d33;margin-top:0}
+.sheet{background:#fff;border-radius:16px;padding:20px;margin-top:18px}
+.masthead{text-align:center;border:2px solid #073b29;border-radius:12px;padding:14px;background:linear-gradient(120deg,#073b29,#18724a);color:#fff;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.arabic{color:#ffe9a8}.bigname{font-size:36px;font-weight:700;line-height:1.3}.smallname{font-size:18px;color:#ffe9a8;font-weight:600}
+.addr{color:#e8f3ec}.formtitle{display:inline-block;background:#fff;color:#073b29;padding:3px 26px;border-radius:20px;font-weight:700;margin-top:8px}
+.section{font-size:22px;font-weight:700;color:#0b4d33;border-bottom:2px solid #d9b45b;padding-bottom:6px;margin:26px 0 14px}
+.sub{font-size:18px;font-weight:700;color:#0b4d33;margin:16px 0 8px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.three{grid-template-columns:repeat(3,1fr)}.full{grid-column:1/-1}
+.field{display:flex;flex-direction:column;gap:5px}.field label{font-weight:700;color:#0b4d33;font-size:15px}
+input,select,textarea{font:16px 'Hind Siliguri';width:100%;border:1px solid #cfe0d2;border-radius:12px;padding:13px;background:#fff;outline-color:#7ac74f}
+textarea{height:80px}
+.preview{width:150px;height:190px;border:2px dashed #8fc79a;border-radius:14px;background:#eef7ee;display:flex;align-items:center;justify-content:center;text-align:center;color:#0b4d33;font-weight:700;overflow:hidden;cursor:pointer}
+.preview img{width:100%;height:100%;object-fit:cover}
+.pledge{background:#eef7ee;border:1px solid #d4e8c8;border-radius:14px;padding:16px;margin-top:20px}
+.pledge h3{color:#0b4d33;margin-top:0}
+.signs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}.sig{text-align:center;font-weight:600}
+.sigbox{height:70px;border:1px dashed #8ba092;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#718277;overflow:hidden;cursor:pointer}.sigbox img{max-width:100%;max-height:100%}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+button.act{border:0;border-radius:30px;background:#125b3c;color:#fff;padding:12px 20px;font:700 15px 'Hind Siliguri';cursor:pointer}
+.alt{background:#58695f!important}.gold{background:#967020!important}
+.panel{background:#fff;border-radius:16px;padding:16px;margin-top:14px}.saved button{width:100%;text-align:left;margin:4px 0;border:0;border-radius:10px;background:#eef7ee;padding:11px;font:600 14px 'Hind Siliguri';cursor:pointer}
+.footer{background:#073b29;color:#fff;text-align:center;padding:28px 14px;margin-top:24px}.footer b{font-size:24px}
+.check{display:flex;gap:8px;align-items:center;font-weight:600;margin:12px 0}.check input{width:20px;height:20px}
+@media(max-width:700px){.row,.three{grid-template-columns:1fr}.hero h1{font-size:30px}.bigname{font-size:27px}.apply{grid-template-columns:1fr 1.6fr}.apply .l{font-size:20px}}
+@media print{@page{size:A4;margin:7mm}body{background:#fff}.top,.hero,.welcome,.apply,.card,.actions,.panel,.footer,.noPrint{display:none!important}
+.wrap{max-width:none;padding:0}.sheet{padding:0;border-radius:0}.masthead{padding:9px}.bigname{font-size:34px}.smallname{font-size:15px}
+.section{font-size:12px;margin:9px 0 5px;padding:3px 7px;background:#eaf3ec;border:0;border-left:4px solid #125b3c;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.sub{font-size:11px;margin:5px 0 3px}.row{gap:5px 10px}.three{grid-template-columns:repeat(3,1fr)}
+.field{flex-direction:row;align-items:end;gap:4px}.field label{font-size:10px;color:#17251d;white-space:nowrap}
+input,select{font-size:10px;padding:2px;border:0;border-bottom:1px dotted #789080;border-radius:0}
+textarea{height:48px;font-size:10px;padding:3px}.preview{width:122px;height:157px;border-radius:0}
+.pledge{padding:7px;margin-top:8px;font-size:10px}.pledge h3{font-size:11px;margin:0 0 3px}.check{display:none}
+.sigbox{height:52px}.signs{margin-top:8px}.photoRow{display:grid;grid-template-columns:1fr 130px;gap:10px}}
+.photoRow{display:grid;grid-template-columns:1fr 160px;gap:14px}@media(max-width:700px){.photoRow{grid-template-columns:1fr}}
+</style></head><body>
+<div class="top"><div><b>বড়াইল আল-জামিয়াতুল কুরআনিয়া</b><small>বড়াইল, নান্দাইল, ময়মনসিংহ</small></div>
+<button class="pill" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">ভর্তি ফরম</button></div>
+<div class="wrap">
+<div class="hero"><div class="arabic" style="color:#967020">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+<h1>বড়াইল আল-জামিয়াতুল কুরআনিয়া</h1><p>কওমী ও এতিমখানা মাদ্রাসা · বড়াইল, নান্দাইল, ময়মনসিংহ</p>
+<div class="welcome">স্বাগতম — আপনি এখন বড়াইল আল-জামিয়াতুল কুরআনিয়ায়।</div>
+<p>কুরআন ও সুন্নাহর আলোকে দ্বীনি শিক্ষা ও সুন্দর চরিত্র গঠনের একটি প্রতিষ্ঠান।</p></div>
+<div class="apply"><div class="l">আবেদন<br>চলছে</div><div class="r"><div>নতুন দাখেলা · শিক্ষাবর্ষ ২০২৭</div>
+<h2>আলহামদুলিল্লাহ, আবেদন গ্রহণ করা হচ্ছে</h2><div>মাদ্রাসা পরিচিতি দেখে আবেদন করুন।</div>
+<button class="bigbtn" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">আবেদন করুন</button></div></div>
+<div class="card"><h2>মাদ্রাসা পরিচিতি</h2><p>বড়াইল আল-জামিয়াতুল কুরআনিয়া কওমী ও এতিমখানা মাদ্রাসা, বড়াইল, নান্দাইল, ময়মনসিংহ। এখানে নূরানী, নাজেরা ও হিফজসহ দ্বীনি শিক্ষা দেওয়া হয়।</p></div>
+
+<main class="sheet" id="form"><div class="masthead"><div class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
 <div class="bigname">বড়াইল আল-জামিয়াতুল কুরআনিয়া</div><div class="smallname">কওমী ও এতিমখানা মাদ্রাসা</div>
 <div class="addr">বড়াইল, নান্দাইল, ময়মনসিংহ</div><div><span class="formtitle">ছাত্র ভর্তি ফরম</span></div></div>
 
-<div class="row three" style="margin-top:10px">
-<div class="field"><label>ফরম নং:</label><input id="formNo" readonly></div>
-<div class="field"><label>অনলাইন ফরম নং:</label><input id="onlineNo" readonly></div>
-<div class="field"><label>ভর্তি নম্বর:</label><input id="admissionNo"></div>
-<div class="field"><label>শিক্ষাবর্ষ:</label><input id="year" value="২০২৭"></div>
-<div class="field"><label>ভর্তির তারিখ:</label><input id="date" type="date"></div>
-<div class="field"><label>জামাত/শ্রেণি:</label><input id="class"></div></div>
+<div class="row three" style="margin-top:14px">
+<div class="field"><label>ফরম নং</label><input id="formNo" readonly></div>
+<div class="field"><label>অনলাইন ফরম নং</label><input id="onlineNo" readonly></div>
+<div class="field"><label>ভর্তি নম্বর</label><input id="admissionNo"></div>
+<div class="field"><label>শিক্ষাবর্ষ</label><input id="year" value="২০২৭"></div>
+<div class="field"><label>ভর্তির তারিখ</label><input id="date" type="date"></div>
+<div class="field"><label>কোন জামাত / শ্রেণিতে ভর্তি হতে চায় *</label><input id="class" placeholder="যেমন: নূরানী / হিফজ"></div></div>
 
-<div class="section">১। ছাত্রের ব্যক্তিগত তথ্য</div>
-<div class="photoGrid"><div class="row">
-<div class="field full"><label>ছাত্রের নাম (বাংলা):</label><input id="name"></div>
-<div class="field full"><label>Student Name (English):</label><input id="nameEn" placeholder="English name"></div>
-<div class="field"><label>পিতার নাম:</label><input id="father"></div>
-<div class="field"><label>মাতার নাম:</label><input id="mother"></div>
-<div class="field"><label>জন্ম তারিখ:</label><input id="dob" type="date"></div>
-<div class="field"><label>বয়স:</label><input id="age"></div>
-<div class="field full"><label>জন্ম নিবন্ধন / আইডি নম্বর:</label><input id="birth"></div>
-<div class="field"><label>রক্তের গ্রুপ:</label><input id="blood"></div>
-<div class="field"><label>মোবাইল:</label><input id="phone"></div>
-</div><div><div class="preview" id="studentPhoto">ছাত্রের ছবি<br>(পাসপোর্ট সাইজ)</div>
-<input type="file" accept="image/*" onchange="photo(event,'studentPhoto')"></div></div>
+<div class="section">ছাত্রের তথ্য</div>
+<div class="photoRow"><div class="row">
+<div class="field full"><label>ছাত্রের নাম (বাংলায়) *</label><input id="name"></div>
+<div class="field full"><label>ছাত্রের নাম (ইংরেজিতে)</label><input id="nameEn"></div>
+<div class="field"><label>জন্মতারিখ *</label><input id="dob" type="date"></div>
+<div class="field"><label>বয়স</label><input id="age"></div>
+<div class="field full"><label>জন্ম নিবন্ধন নম্বর</label><input id="birth"></div>
+<div class="field"><label>রক্তের গ্রুপ</label><select id="blood"><option>জানা নেই</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select></div>
+<div class="field"><label>যোগাযোগের মোবাইল নম্বর *</label><input id="phone"></div>
+</div><div><div class="field"><label>ছাত্রের ছবি</label>
+<div class="preview" id="studentPhoto" onclick="document.getElementById('photoFile').click()">+<br>ছবিতে ট্যাপ করে<br>ছবি যোগ করুন</div>
+<input hidden id="photoFile" type="file" accept="image/*" onchange="photo(event,'studentPhoto')">
+<small class="noPrint">পাসপোর্ট সাইজে নিজে থেকে ছোট হয়ে সেভ হবে।</small></div></div></div>
 
-<div class="section">২। ঠিকানা ও অভিভাবক</div><div class="row">
-<div class="field"><label>গ্রাম:</label><input id="village"></div><div class="field"><label>ডাকঘর:</label><input id="post"></div>
-<div class="field"><label>ইউনিয়ন:</label><input id="union"></div><div class="field"><label>উপজেলা:</label><input id="upazila"></div>
-<div class="field"><label>জেলা:</label><input id="district"></div><div class="field"><label>বিভাগ:</label><input id="division"></div>
-<div class="field full"><label>বিস্তারিত ঠিকানা:</label><input id="address"></div>
-<div class="field"><label>অভিভাবকের নাম:</label><input id="guardian"></div>
-<div class="field"><label>সম্পর্ক:</label><input id="relation"></div>
-<div class="field"><label>অভিভাবকের মোবাইল:</label><input id="gphone"></div>
-<div class="field"><label>অভিভাবকের আইডি নং:</label><input id="gid"></div>
-<div class="field"><label>জরুরি যোগাযোগ:</label><input id="emergency"></div>
-<div class="field"><label>ধরন:</label><select id="residence"><option>আবাসিক</option><option>অনাবাসিক</option></select></div></div>
+<div class="section">বাবা-মা ও অভিভাবক</div><div class="row">
+<div class="field"><label>বাবার নাম *</label><input id="father"></div>
+<div class="field"><label>বাবার মোবাইল নম্বর</label><input id="fphone"></div>
+<div class="field"><label>মায়ের নাম *</label><input id="mother"></div>
+<div class="field"><label>মায়ের মোবাইল নম্বর</label><input id="mphone"></div>
+<div class="field"><label>অভিভাবকের নাম</label><input id="guardian"></div>
+<div class="field"><label>সম্পর্ক</label><input id="relation"></div>
+<div class="field"><label>অভিভাবকের মোবাইল</label><input id="gphone"></div>
+<div class="field"><label>অভিভাবকের আইডি নং</label><input id="gid"></div>
+<div class="field"><label>জরুরি যোগাযোগ</label><input id="emergency"></div>
+<div class="field"><label>ধরন</label><select id="residence"><option>আবাসিক</option><option>অনাবাসিক</option></select></div></div>
 
-<div class="section">৩। পূর্বের শিক্ষা</div><div class="row">
-<div class="field"><label>পূর্বের মাদ্রাসার নাম:</label><input id="previous"></div>
-<div class="field"><label>পূর্বের মাদ্রাসার ঠিকানা:</label><input id="previousAddr"></div>
-<div class="field"><label>সর্বশেষ জামাত:</label><input id="previousClass"></div>
-<div class="field"><label>ছাড়পত্র/সনদ:</label><select id="certificate"><option>নেই</option><option>আছে</option></select></div></div>
+<div class="section">ঠিকানা</div><div class="sub">বর্তমান ঠিকানা</div><div class="row">
+<div class="field"><label>গ্রাম *</label><input id="village"></div>
+<div class="field"><label>বিভাগ *</label><select id="division" onchange="fillDistrict()"><option value="">বিভাগ বেছে নিন</option></select></div>
+<div class="field"><label>জেলা *</label><select id="district"><option value="">আগে বিভাগ বেছে নিন</option></select></div>
+<div class="field"><label>থানা / উপজেলা *</label><input id="upazila" placeholder="উপজেলার নাম লিখুন"></div>
+<div class="field"><label>পোস্ট অফিস</label><input id="post"></div>
+<div class="field"><label>ইউনিয়ন</label><input id="union"></div>
+<div class="field full"><label>বিস্তারিত ঠিকানা</label><input id="address"></div></div>
+<label class="check"><input type="checkbox" id="sameAddr" onchange="copyAddr()"> বর্তমান ও স্থায়ী ঠিকানা একই</label>
+<div class="sub">স্থায়ী ঠিকানা</div><div class="row">
+<div class="field"><label>গ্রাম</label><input id="pvillage"></div>
+<div class="field"><label>বিভাগ</label><input id="pdivision"></div>
+<div class="field"><label>জেলা</label><input id="pdistrict"></div>
+<div class="field"><label>থানা / উপজেলা</label><input id="pupazila"></div>
+<div class="field"><label>পোস্ট অফিস</label><input id="ppost"></div>
+<div class="field"><label>ইউনিয়ন</label><input id="punion"></div></div>
 
-<div class="section">৪। ভর্তি পরীক্ষার নম্বর</div><div class="row three">
-<div class="field"><label>নূরানী:</label><input class="mark" id="nurani" type="number"></div>
-<div class="field"><label>নাজেরা:</label><input class="mark" id="nazera" type="number"></div>
-<div class="field"><label>হিফজ:</label><input class="mark" id="hifz" type="number"></div>
-<div class="field"><label>বাংলা:</label><input class="mark" id="bangla" type="number"></div>
-<div class="field"><label>ইংরেজি:</label><input class="mark" id="english" type="number"></div>
-<div class="field"><label>গণিত:</label><input class="mark" id="math" type="number"></div>
-<div class="field"><label>মোট নম্বর:</label><input id="total" readonly></div>
-<div class="field"><label>পরীক্ষকের মন্তব্য:</label><input id="comment"></div>
-<div class="field"><label>ফলাফল:</label><select id="result"><option>অপেক্ষমাণ</option><option>উত্তীর্ণ</option><option>অনুত্তীর্ণ</option></select></div></div>
+<div class="section">আগের পড়াশোনা</div><div class="row">
+<div class="field"><label>আগে কোন মাদ্রাসা / প্রতিষ্ঠানে পড়েছে</label><input id="previous"></div>
+<div class="field"><label>পূর্বের মাদ্রাসার ঠিকানা</label><input id="previousAddr"></div>
+<div class="field"><label>আগে কোন শ্রেণিতে পড়েছে</label><input id="previousClass"></div>
+<div class="field"><label>ছাড়পত্র/সনদ</label><select id="certificate"><option>নেই</option><option>আছে</option></select></div></div>
+
+<div class="section">ভর্তি পরীক্ষার নম্বর</div><div class="row three">
+<div class="field"><label>নূরানী</label><input class="mark" id="nurani" type="number"></div>
+<div class="field"><label>নাজেরা</label><input class="mark" id="nazera" type="number"></div>
+<div class="field"><label>হিফজ</label><input class="mark" id="hifz" type="number"></div>
+<div class="field"><label>বাংলা</label><input class="mark" id="bangla" type="number"></div>
+<div class="field"><label>ইংরেজি</label><input class="mark" id="english" type="number"></div>
+<div class="field"><label>গণিত</label><input class="mark" id="math" type="number"></div>
+<div class="field"><label>মোট নম্বর</label><input id="total" readonly></div>
+<div class="field"><label>পরীক্ষকের মন্তব্য</label><input id="comment"></div>
+<div class="field"><label>ফলাফল</label><select id="result"><option>অপেক্ষমাণ</option><option>উত্তীর্ণ</option><option>অনুত্তীর্ণ</option></select></div></div>
+
+<div class="pledge"><h3>অভিভাবকের অঙ্গীকার</h3>
+<p>আমি অঙ্গীকার করছি, উপরে দেওয়া তথ্য সত্য; ছাত্র মাদ্রাসার নিয়ম, পড়াশোনা ও শৃঙ্খলা মেনে চলবে, এতে আমি সহায়তা করব; মাদ্রাসার খরচ সময়মতো পরিশোধ করব এবং ছাত্রের বিষয়ে মাদ্রাসা কর্তৃপক্ষের সিদ্ধান্ত মেনে নেব।</p>
+<label class="check"><input type="checkbox" id="pledge"> আমি উপরের অঙ্গীকার পড়েছি এবং মেনে নিচ্ছি। *</label></div>
 
 <div class="signs">
-<div class="sig"><div class="sigbox" id="sig1">স্বাক্ষরের ছবি</div><input type="file" accept="image/*" onchange="photo(event,'sig1')">ছাত্রের স্বাক্ষর</div>
-<div class="sig"><div class="sigbox" id="sig2">স্বাক্ষরের ছবি</div><input type="file" accept="image/*" onchange="photo(event,'sig2')">অভিভাবকের স্বাক্ষর</div>
-<div class="sig"><div class="sigbox" id="sig3">স্বাক্ষরের ছবি</div><input type="file" accept="image/*" onchange="photo(event,'sig3')">মুহতামিম সাহেবের স্বাক্ষর</div></div>
+<div class="sig"><div class="sigbox" id="sig1" onclick="document.getElementById('s1').click()">স্বাক্ষরে ট্যাপ করুন</div><input hidden id="s1" type="file" accept="image/*" onchange="photo(event,'sig1')">ছাত্রের স্বাক্ষর</div>
+<div class="sig"><div class="sigbox" id="sig2" onclick="document.getElementById('s2').click()">স্বাক্ষরে ট্যাপ করুন</div><input hidden id="s2" type="file" accept="image/*" onchange="photo(event,'sig2')">অভিভাবকের স্বাক্ষর</div>
+<div class="sig"><div class="sigbox" id="sig3" onclick="document.getElementById('s3').click()">স্বাক্ষরে ট্যাপ করুন</div><input hidden id="s3" type="file" accept="image/*" onchange="photo(event,'sig3')">মুহতামিম সাহেবের স্বাক্ষর</div></div>
 
-<div class="row three" style="margin-top:10px">
-<div class="field"><label>ভর্তি অনুমোদন:</label><input id="approval"></div>
-<div class="field"><label>রেজিস্টার নং:</label><input id="register"></div>
-<div class="field"><label>অফিস মন্তব্য:</label><input id="office"></div></div>
-
-<div class="section">৫। নোট</div><textarea id="note" placeholder="নোট লিখুন"></textarea>
+<div class="row three" style="margin-top:14px">
+<div class="field"><label>ভর্তি অনুমোদন</label><input id="approval"></div>
+<div class="field"><label>রেজিস্টার নং</label><input id="register"></div>
+<div class="field"><label>অফিস মন্তব্য</label><input id="office"></div></div>
+<div class="section">নোট</div><textarea id="note" placeholder="নোট লিখুন"></textarea>
 </main>
 
-<div class="actions"><button onclick="newForm()">নতুন ফরম</button><button onclick="saveForm()">তথ্য সংরক্ষণ</button>
-<button class="gold" onclick="window.print()">PDF ডাউনলোড / প্রিন্ট</button><button class="alt" onclick="backup()">ব্যাকআপ ডাউনলোড</button>
-<button class="alt" onclick="restore.click()">ব্যাকআপ ফেরত নিন</button><input hidden id="restore" type="file" accept=".json" onchange="restoreData(event)"></div>
+<div class="actions"><button class="act" onclick="saveForm()">আবেদন জমা দিন</button>
+<button class="act gold" onclick="window.print()">PDF ডাউনলোড / প্রিন্ট</button>
+<button class="act alt" onclick="newForm()">নতুন ফরম</button>
+<button class="act alt" onclick="backup()">ব্যাকআপ ডাউনলোড</button>
+<button class="act alt" onclick="restore.click()">ব্যাকআপ ফেরত নিন</button>
+<input hidden id="restore" type="file" accept=".json" onchange="restoreData(event)"></div>
 
 <section class="panel"><h2>সংরক্ষিত ভর্তি তালিকা · মোট: <span id="count">০</span> জন</h2>
-<div class="field"><label>নাম খুঁজুন (বাংলা/English):</label><input id="search" oninput="refresh()" placeholder="নাম লিখুন"></div>
+<div class="field"><label>নাম খুঁজুন (বাংলা/English)</label><input id="search" oninput="refresh()" placeholder="নাম লিখুন"></div>
 <div class="saved" id="list" style="margin-top:8px"></div>
-<p class="muted">তথ্য এই ব্রাউজারেই সংরক্ষিত থাকে। নিয়মিত ব্যাকআপ ডাউনলোড করে রাখুন।</p></section>
+<p>তথ্য এই ব্রাউজারেই সংরক্ষিত থাকে। নিয়মিত ব্যাকআপ ডাউনলোড করে রাখুন।</p></section>
 </div>
+<div class="footer"><b>বড়াইল আল-জামিয়াতুল কুরআনিয়া</b><br>কওমী ও এতিমখানা মাদ্রাসা<br>বড়াইল, নান্দাইল, ময়মনসিংহ<br><br>© বড়াইল আল-জামিয়াতুল কুরআনিয়া</div>
 <script>
 const KEY='borail_admission_v4';
-const fields=['formNo','onlineNo','admissionNo','year','date','class','name','nameEn','father','mother','dob','age','birth','blood','phone','village','post','union','upazila','district','division','address','guardian','relation','gphone','gid','emergency','residence','previous','previousAddr','previousClass','certificate','nurani','nazera','hifz','bangla','english','math','total','comment','result','approval','register','office','note'];
+const fields=['formNo','onlineNo','admissionNo','year','date','class','name','nameEn','father','fphone','mother','mphone','dob','age','birth','blood','phone','village','post','union','upazila','district','division','address','pvillage','ppost','punion','pupazila','pdistrict','pdivision','guardian','relation','gphone','gid','emergency','residence','previous','previousAddr','previousClass','certificate','nurani','nazera','hifz','bangla','english','math','total','comment','result','approval','register','office','note'];
+const districts={'ঢাকা':['ঢাকা','গাজীপুর','নারায়ণগঞ্জ','টাঙ্গাইল','কিশোরগঞ্জ','মানিকগঞ্জ','মুন্সীগঞ্জ','নরসিংদী','ফরিদপুর','গোপালগঞ্জ','মাদারীপুর','রাজবাড়ী','শরীয়তপুর'],'ময়মনসিংহ':['ময়মনসিংহ','জামালপুর','নেত্রকোণা','শেরপুর'],'চট্টগ্রাম':['চট্টগ্রাম','কক্সবাজার','কুমিল্লা','ফেনী','ব্রাহ্মণবাড়িয়া','রাঙ্গামাটি','নোয়াখালী','চাঁদপুর','লক্ষ্মীপুর','খাগড়াছড়ি','বান্দরবান'],'রাজশাহী':['রাজশাহী','বগুড়া','পাবনা','সিরাজগঞ্জ','নাটোর','জয়পুরহাট','চাঁপাইনবাবগঞ্জ','নওগাঁ'],'খুলনা':['খুলনা','যশোর','কুষ্টিয়া','মাগুরা','নড়াইল','সাতক্ষীরা','মেহেরপুর','চুয়াডাঙ্গা','ঝিনাইদহ','বাগেরহাট'],'বরিশাল':['বরিশাল','পটুয়াখালী','ভোলা','পিরোজপুর','বরগুনা','ঝালকাঠি'],'সিলেট':['সিলেট','মৌলভীবাজার','হবিগঞ্জ','সুনামগঞ্জ'],'রংপুর':['রংপুর','দিনাজপুর','কুড়িগ্রাম','গাইবান্ধা','নীলফামারী','পঞ্চগড়','ঠাকুরগাঁও','লালমনিরহাট']};
 let data=JSON.parse(localStorage.getItem(KEY)||'[]'),active=null,imgs={};
 const el=id=>document.getElementById(id),pad=n=>String(n).padStart(4,'0');
+Object.keys(districts).forEach(d=>el('division').innerHTML+='<option>'+d+'</option>');
+function fillDistrict(v){let d=el('division').value;el('district').innerHTML='<option value="">জেলা বেছে নিন</option>'+(districts[d]||[]).map(x=>'<option>'+x+'</option>').join('');if(v)el('district').value=v}
+function copyAddr(){if(!el('sameAddr').checked)return;el('pvillage').value=el('village').value;el('pdivision').value=el('division').value;el('pdistrict').value=el('district').value;el('pupazila').value=el('upazila').value;el('ppost').value=el('post').value;el('punion').value=el('union').value}
 function safe(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function nextNo(){return data.reduce((m,x)=>Math.max(m,parseInt(x.formNo)||0),0)+1}
-function photo(e,id){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{imgs[id]=r.result;el(id).innerHTML='<img src="'+r.result+'">'};r.readAsDataURL(f)}
+function photo(e,id){let f=e.target.files[0];if(!f)return;let img=new Image();img.onload=()=>{let c=document.createElement('canvas'),w=id==='studentPhoto'?350:500;c.width=w;c.height=img.height*w/img.width;c.getContext('2d').drawImage(img,0,0,c.width,c.height);imgs[id]=c.toDataURL('image/jpeg',.75);el(id).innerHTML='<img src="'+imgs[id]+'">'};img.src=URL.createObjectURL(f)}
 function calc(){let t=[...document.querySelectorAll('.mark')].reduce((a,i)=>a+(Number(i.value)||0),0);el('total').value=t||''}
 document.querySelectorAll('.mark').forEach(i=>i.addEventListener('input',calc));
-function newForm(){fields.forEach(id=>el(id).value='');el('year').value='২০২৭';el('date').value=new Date().toISOString().slice(0,10);
+function newForm(){fields.forEach(id=>{if(el(id))el(id).value=''});el('year').value='২০২৭';el('date').value=new Date().toISOString().slice(0,10);el('blood').value='জানা নেই';
 let n=nextNo();el('formNo').value=pad(n);el('onlineNo').value='ON-'+new Date().getFullYear()+'-'+pad(n);
-imgs={};el('studentPhoto').innerHTML='ছাত্রের ছবি<br>(পাসপোর্ট সাইজ)';['sig1','sig2','sig3'].forEach(id=>el(id).textContent='স্বাক্ষরের ছবি');active=null;calc()}
+imgs={};el('studentPhoto').innerHTML='+<br>ছবিতে ট্যাপ করে<br>ছবি যোগ করুন';['sig1','sig2','sig3'].forEach(id=>el(id).textContent='স্বাক্ষরে ট্যাপ করুন');
+el('pledge').checked=false;el('sameAddr').checked=false;fillDistrict();active=null;calc()}
 function saveForm(){if(!el('name').value.trim()){alert('ছাত্রের নাম লিখুন।');return}
-let o={id:active||String(Date.now()),imgs};fields.forEach(id=>o[id]=el(id).value);
+if(!el('pledge').checked){alert('অভিভাবকের অঙ্গীকারে টিক দিন।');return}
+let o={id:active||String(Date.now()),imgs};fields.forEach(id=>o[id]=el(id)?el(id).value:'');
 let i=data.findIndex(x=>x.id===o.id);if(i<0)data.push(o);else data[i]=o;active=o.id;
-try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){alert('ছবি বড় হওয়ায় সংরক্ষণ হয়নি, ছোট ছবি দিন।');return}
-refresh();alert('ভর্তি তথ্য সংরক্ষণ হয়েছে।')}
-function load(id){let o=data.find(x=>x.id===id);if(!o)return;active=id;fields.forEach(k=>el(k).value=o[k]||'');imgs=o.imgs||{};
-el('studentPhoto').innerHTML=imgs.studentPhoto?'<img src="'+imgs.studentPhoto+'">':'ছাত্রের ছবি<br>(পাসপোর্ট সাইজ)';
-['sig1','sig2','sig3'].forEach(k=>el(k).innerHTML=imgs[k]?'<img src="'+imgs[k]+'">':'স্বাক্ষরের ছবি');
-calc();scrollTo({top:0,behavior:'smooth'})}
+try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){alert('ছবি বড় হওয়ায় সংরক্ষণ হয়নি।');return}
+refresh();alert('আবেদন জমা হয়েছে।')}
+function load(id){let o=data.find(x=>x.id===id);if(!o)return;active=id;fields.forEach(k=>{if(el(k))el(k).value=o[k]||''});fillDistrict(o.district);imgs=o.imgs||{};
+el('studentPhoto').innerHTML=imgs.studentPhoto?'<img src="'+imgs.studentPhoto+'">':'+<br>ছবিতে ট্যাপ করে<br>ছবি যোগ করুন';
+['sig1','sig2','sig3'].forEach(k=>el(k).innerHTML=imgs[k]?'<img src="'+imgs[k]+'">':'স্বাক্ষরে ট্যাপ করুন');
+calc();el('form').scrollIntoView({behavior:'smooth'})}
 function refresh(){el('count').textContent=data.length.toLocaleString('bn-BD');
 let q=el('search').value.trim().toLowerCase();
 let rows=data.filter(x=>!q||(x.name||'').toLowerCase().includes(q)||(x.nameEn||'').toLowerCase().includes(q));
-el('list').innerHTML=rows.slice().reverse().map(x=>'<button class="alt" onclick="load(\''+x.id+'\')">'+safe(x.formNo)+' · '+safe(x.name)+(x.nameEn?' ('+safe(x.nameEn)+')':'')+' · '+safe(x.class)+'</button>').join('')||'কোনো ভর্তি সংরক্ষণ করা হয়নি।'}
-function backup(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}));a.download='madrasa-admission-backup.json';a.click()}
-function restoreData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let o=JSON.parse(r.result);if(!Array.isArray(o))throw 0;
-let m=new Map(data.map(x=>[x.id,x]));o.forEach(x=>m.set(x.id,x));data=[...m.values()];localStorage.setItem(KEY,JSON.stringify(data));refresh();alert('ব্যাকআপ ফিরিয়ে আনা হয়েছে।')}catch(_){alert('ব্যাকআপ ফাইল সঠিক নয়।')}};r.readAsText(f)}
-newForm();refresh();
-</script></body></html>
+el('list').innerHTML=rows.slice().reverse().map(x=>'<button onclick="load(\''+x.id+'\')">'+safe(x.formNo)+' · '+safe(x.name)+(x.nameEn?' ('+safe(x.nameEn)+')':'')+' · '+safe(x.class)+'</button>').join
