@@ -5,31 +5,34 @@
 .wrap{max-width:1000px;margin:12px auto;padding:0 10px}.actions{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}
 button{border:0;border-radius:7px;background:#125b3c;color:#fff;padding:8px 13px;font:600 13px 'Hind Siliguri';cursor:pointer}.alt{background:#58695f}.gold{background:#967020}
 .sheet{background:#fff;border:1px solid #d5e1d8;border-radius:10px;padding:14px}
-.masthead{text-align:center;border:2px solid #125b3c;padding:8px;background:linear-gradient(#fff,#f4faf6)}
-.arabic{color:#125b3c;font-size:14px}.bigname{font-size:30px;font-weight:700;color:#073b29;line-height:1.25}
-.smallname{font-size:16px;font-weight:600;color:#125b3c}.addr{font-size:13px;color:#43564a}
-.formtitle{display:inline-block;background:#125b3c;color:#fff;padding:3px 26px;border-radius:3px;font-weight:700;margin-top:7px}
-.row{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 12px}.three{grid-template-columns:repeat(3,1fr)}.full{grid-column:1/-1}
-.field{display:flex;align-items:end;gap:4px;min-width:0}.field label{font-size:11px;font-weight:600;white-space:nowrap}
-input,select,textarea{font:12px 'Hind Siliguri';width:100%;min-width:0;border:0;border-bottom:1px dotted #789080;padding:3px;background:#fbfdfb;outline-color:#7aaf8e}
-textarea{border:1px solid #ccd8cf;height:52px;resize:vertical}
-.section{background:#eaf3ec;border-left:4px solid #125b3c;padding:3px 7px;margin:9px 0 6px;font-size:12px;font-weight:700;color:#073b29}
-.photoGrid{display:grid;grid-template-columns:1fr 105px;gap:10px}.preview{height:105px;border:1px dashed #8ba092;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;color:#718277;overflow:hidden;background:#f8fbf9}
-.preview img{width:100%;height:100%;object-fit:contain}input[type=file]{font-size:10px;border:0}
-.signs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}.sig{text-align:center;font-size:11px}
-.sigbox{height:58px;border:1px dashed #8ba092;display:flex;align-items:center;justify-content:center;color:#718277;overflow:hidden;margin-bottom:3px}.sigbox img{max-width:100%;max-height:100%}
+.masthead{text-align:center;border:2px solid #073b29;border-radius:8px;padding:12px;background:linear-gradient(120deg,#073b29,#18724a);color:#fff;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.arabic{color:#ffe9a8;font-size:15px}.bigname{font-size:38px;font-weight:700;color:#fff;line-height:1.25}
+.smallname{font-size:18px;font-weight:600;color:#ffe9a8}.addr{font-size:14px;color:#e8f3ec}
+.formtitle{display:inline-block;background:#fff;color:#073b29;padding:3px 26px;border-radius:3px;font-weight:700;margin-top:7px;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.row{display:grid;grid-template-columns:repeat(2,1fr);gap:7px 12px}.three{grid-template-columns:repeat(3,1fr)}.full{grid-column:1/-1}
+.field{display:flex;align-items:end;gap:4px;min-width:0}.field label{font-size:12px;font-weight:600;white-space:nowrap}
+input,select,textarea{font:13px 'Hind Siliguri';width:100%;min-width:0;border:0;border-bottom:1px dotted #789080;padding:3px;background:#fbfdfb;outline-color:#7aaf8e}
+textarea{border:1px solid #ccd8cf;height:64px;resize:vertical}
+.section{background:#eaf3ec;border-left:4px solid #125b3c;padding:4px 8px;margin:11px 0 7px;font-size:13px;font-weight:700;color:#073b29;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.photoGrid{display:grid;grid-template-columns:1fr 140px;gap:12px}.preview{width:140px;height:180px;border:1px dashed #8ba092;display:flex;align-items:center;justify-content:center;text-align:center;font-size:12px;color:#718277;overflow:hidden;background:#f8fbf9}
+.preview img{width:100%;height:100%;object-fit:cover}input[type=file]{font-size:10px;border:0}
+.signs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}.sig{text-align:center;font-size:12px}
+.sigbox{height:70px;border:1px dashed #8ba092;display:flex;align-items:center;justify-content:center;color:#718277;overflow:hidden;margin-bottom:3px}.sigbox img{max-width:100%;max-height:100%}
 .panel{background:#fff;border:1px solid #d5e1d8;border-radius:10px;padding:12px;margin-top:12px}.panel h2{font-size:15px;color:#073b29;margin:0 0 8px}
 .saved button{width:100%;text-align:left;margin:3px 0}.muted{font-size:11px;color:#617267}
-@media(max-width:700px){.row,.three{grid-template-columns:1fr}.bigname{font-size:23px}.photoGrid{grid-template-columns:1fr 90px}}
-@media print{@page{size:A4;margin:6mm}body{background:#fff}.actions,.panel,.noPrint{display:none!important}.wrap{margin:0;padding:0;max-width:none}
-.sheet{border:0;padding:0}.bigname{font-size:24px}.smallname{font-size:13px}.section{margin:5px 0 3px;padding:2px 6px;font-size:10px}
-.field label{font-size:9px}input,select{font-size:9px;padding:1px}.row{gap:3px 9px}.preview{height:72px}.sigbox{height:38px}.masthead{padding:5px}textarea{height:34px;font-size:9px}}
+@media(max-width:700px){.row,.three{grid-template-columns:1fr}.bigname{font-size:28px}.photoGrid{grid-template-columns:1fr 110px}.preview{width:110px;height:142px}}
+@media print{@page{size:A4;margin:7mm}body{background:#fff}.actions,.panel,.noPrint{display:none!important}.wrap{margin:0;padding:0;max-width:none}
+.sheet{border:0;padding:0}.bigname{font-size:36px}.smallname{font-size:16px}.addr{font-size:13px}.arabic{font-size:14px}
+.masthead{padding:10px}.section{margin:10px 0 6px;padding:4px 8px;font-size:12px}
+.field label{font-size:11px}input,select{font-size:11px;padding:2px}.row{gap:6px 10px}
+.photoGrid{grid-template-columns:1fr 128px}.preview{width:128px;height:165px}
+.sigbox{height:62px}.signs{margin-top:12px}textarea{height:62px;font-size:11px}}
 </style></head><body><div class="wrap">
 <main class="sheet"><div class="masthead"><div class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
 <div class="bigname">বড়াইল আল-জামিয়াতুল কুরআনিয়া</div><div class="smallname">কওমী ও এতিমখানা মাদ্রাসা</div>
 <div class="addr">বড়াইল, নান্দাইল, ময়মনসিংহ</div><div><span class="formtitle">ছাত্র ভর্তি ফরম</span></div></div>
 
-<div class="row three" style="margin-top:8px">
+<div class="row three" style="margin-top:10px">
 <div class="field"><label>ফরম নং:</label><input id="formNo" readonly></div>
 <div class="field"><label>অনলাইন ফরম নং:</label><input id="onlineNo" readonly></div>
 <div class="field"><label>ভর্তি নম্বর:</label><input id="admissionNo"></div>
@@ -48,7 +51,7 @@ textarea{border:1px solid #ccd8cf;height:52px;resize:vertical}
 <div class="field full"><label>জন্ম নিবন্ধন / আইডি নম্বর:</label><input id="birth"></div>
 <div class="field"><label>রক্তের গ্রুপ:</label><input id="blood"></div>
 <div class="field"><label>মোবাইল:</label><input id="phone"></div>
-</div><div><div class="preview" id="studentPhoto">ছাত্রের ছবি</div>
+</div><div><div class="preview" id="studentPhoto">ছাত্রের ছবি<br>(পাসপোর্ট সাইজ)</div>
 <input type="file" accept="image/*" onchange="photo(event,'studentPhoto')"></div></div>
 
 <div class="section">২। ঠিকানা ও অভিভাবক</div><div class="row">
@@ -85,7 +88,7 @@ textarea{border:1px solid #ccd8cf;height:52px;resize:vertical}
 <div class="sig"><div class="sigbox" id="sig2">স্বাক্ষরের ছবি</div><input type="file" accept="image/*" onchange="photo(event,'sig2')">অভিভাবকের স্বাক্ষর</div>
 <div class="sig"><div class="sigbox" id="sig3">স্বাক্ষরের ছবি</div><input type="file" accept="image/*" onchange="photo(event,'sig3')">মুহতামিম সাহেবের স্বাক্ষর</div></div>
 
-<div class="row three" style="margin-top:8px">
+<div class="row three" style="margin-top:10px">
 <div class="field"><label>ভর্তি অনুমোদন:</label><input id="approval"></div>
 <div class="field"><label>রেজিস্টার নং:</label><input id="register"></div>
 <div class="field"><label>অফিস মন্তব্য:</label><input id="office"></div></div>
@@ -114,14 +117,14 @@ function calc(){let t=[...document.querySelectorAll('.mark')].reduce((a,i)=>a+(N
 document.querySelectorAll('.mark').forEach(i=>i.addEventListener('input',calc));
 function newForm(){fields.forEach(id=>el(id).value='');el('year').value='২০২৭';el('date').value=new Date().toISOString().slice(0,10);
 let n=nextNo();el('formNo').value=pad(n);el('onlineNo').value='ON-'+new Date().getFullYear()+'-'+pad(n);
-imgs={};el('studentPhoto').textContent='ছাত্রের ছবি';['sig1','sig2','sig3'].forEach(id=>el(id).textContent='স্বাক্ষরের ছবি');active=null;calc()}
+imgs={};el('studentPhoto').innerHTML='ছাত্রের ছবি<br>(পাসপোর্ট সাইজ)';['sig1','sig2','sig3'].forEach(id=>el(id).textContent='স্বাক্ষরের ছবি');active=null;calc()}
 function saveForm(){if(!el('name').value.trim()){alert('ছাত্রের নাম লিখুন।');return}
 let o={id:active||String(Date.now()),imgs};fields.forEach(id=>o[id]=el(id).value);
 let i=data.findIndex(x=>x.id===o.id);if(i<0)data.push(o);else data[i]=o;active=o.id;
 try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){alert('ছবি বড় হওয়ায় সংরক্ষণ হয়নি, ছোট ছবি দিন।');return}
 refresh();alert('ভর্তি তথ্য সংরক্ষণ হয়েছে।')}
 function load(id){let o=data.find(x=>x.id===id);if(!o)return;active=id;fields.forEach(k=>el(k).value=o[k]||'');imgs=o.imgs||{};
-el('studentPhoto').innerHTML=imgs.studentPhoto?'<img src="'+imgs.studentPhoto+'">':'ছাত্রের ছবি';
+el('studentPhoto').innerHTML=imgs.studentPhoto?'<img src="'+imgs.studentPhoto+'">':'ছাত্রের ছবি<br>(পাসপোর্ট সাইজ)';
 ['sig1','sig2','sig3'].forEach(k=>el(k).innerHTML=imgs[k]?'<img src="'+imgs[k]+'">':'স্বাক্ষরের ছবি');
 calc();scrollTo({top:0,behavior:'smooth'})}
 function refresh(){el('count').textContent=data.length.toLocaleString('bn-BD');
@@ -133,3 +136,6 @@ function restoreData(e){let f=e.target.files[0];if(!f)return;let r=new FileReade
 let m=new Map(data.map(x=>[x.id,x]));o.forEach(x=>m.set(x.id,x));data=[...m.values()];localStorage.setItem(KEY,JSON.stringify(data));refresh();alert('ব্যাকআপ ফিরিয়ে আনা হয়েছে।')}catch(_){alert('ব্যাকআপ ফাইল সঠিক নয়।')}};r.readAsText(f)}
 newForm();refresh();
 </script></body></html>
+আগের মতোই বসাইবেন হুজুর: কলম ✏️, *Ctrl + A*, *Ctrl + V*, *Commit changes*।
+
+তারপর ওয়েবসাইট খুইলা PDF বানাইয়া ছবি পাঠাইয়েন, সবুজ রংটা আসছে কিনা দেখি।
