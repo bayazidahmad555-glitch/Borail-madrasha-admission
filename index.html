@@ -3,34 +3,35 @@
 <title>ছাত্র ভর্তি ফরম - বড়াইল আল-জামিয়াতুল কুরআনিয়া</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700;800&family=Amiri:wght@400;700&display=swap');
-*{box-sizing:border-box}body{margin:0;background:#e8efe9;color:#1c2b21;font-family:'Hind Siliguri',sans-serif;font-size:16px}
+*{box-sizing:border-box}body{margin:0;background:#e8efe9;color:#1c2b21;font-family:'Hind Siliguri',sans-serif}
 .wrap{max-width:980px;margin:14px auto;padding:0 10px}
 .actions{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
 button{border:0;border-radius:8px;background:#14663f;color:#fff;padding:10px 18px;font:600 15px 'Hind Siliguri';cursor:pointer}
-.alt{background:#5b6d60}.gold{background:#9a741f}
+.alt{background:#5b6d60}.gold{background:#9a741f}.black{background:#222}
 .sheet{background:#fff;border:1px solid #cfddd2;border-radius:12px;padding:20px 22px;box-shadow:0 2px 10px #0001}
-.mast{text-align:center;border-bottom:3px double #14663f;padding-bottom:10px}
+body.bw .sheet{filter:grayscale(1)}
+.mast{text-align:center;border-bottom:3px double #14663f;padding-bottom:9px}
 .bismillah{font-family:Amiri,serif;font-size:22px;color:#14663f}
-.mname{font-family:'Noto Serif Bengali',serif;font-size:44px;font-weight:800;color:#0d4d2e;line-height:1.35}
+.mname{font-family:'Noto Serif Bengali',serif;font-size:44px;font-weight:800;color:#0d4d2e;line-height:1.3}
 .sname{font-family:'Noto Serif Bengali',serif;font-size:21px;font-weight:700;color:#8a6d1f}
 .addr{font-size:16px;color:#43564a}
-.ftitle{display:inline-block;margin-top:8px;background:#14663f;color:#fff;font-weight:700;font-size:19px;padding:3px 36px;border-radius:20px}
-.toprow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:12px 0 4px}
+.ftitle{display:inline-block;margin-top:7px;background:#14663f;color:#fff;font-weight:700;font-size:19px;padding:3px 36px;border-radius:20px}
+.toprow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;margin:11px 0 4px}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}
 .three{grid-template-columns:1fr 1fr 1fr}.full{grid-column:1/-1}
 .f{display:flex;align-items:end;gap:5px;min-width:0}
-.f label{font-size:14.5px;font-weight:600;white-space:nowrap}
-input,select,textarea{width:100%;min-width:0;border:0;border-bottom:1px dotted #7d9685;background:#fbfdfb;padding:4px;font:15.5px 'Hind Siliguri';outline-color:#14663f}
+.f label{font-size:15px;font-weight:600;white-space:nowrap}
+input,select{width:100%;min-width:0;border:0;border-bottom:1px dotted #7d9685;background:#fbfdfb;padding:4px;font:16px 'Hind Siliguri';outline-color:#14663f}
 input[type=checkbox]{width:auto}
-.sec{background:#e3f0e6;color:#0d4d2e;font-weight:700;font-size:16.5px;padding:5px 10px;border-radius:6px;margin:15px 0 9px;border-left:5px solid #14663f}
+.sec{background:#e3f0e6;color:#0d4d2e;font-weight:700;font-size:17px;padding:5px 10px;border-radius:6px;margin:14px 0 9px;border-left:5px solid #14663f}
 .pgrid{display:grid;grid-template-columns:1fr 140px;gap:16px}
-.photo{width:140px;height:180px;aspect-ratio:35/45;border:1.5px dashed #8ba892;border-radius:6px;display:flex;align-items:center;justify-content:center;text-align:center;color:#6d8272;font-size:13px;overflow:hidden;cursor:pointer;background:#f7faf7}
+.photo{width:140px;height:180px;border:1.5px dashed #8ba892;border-radius:6px;display:flex;align-items:center;justify-content:center;text-align:center;color:#6d8272;font-size:13px;overflow:hidden;cursor:pointer;background:#f7faf7}
 .photo img{width:100%;height:100%;object-fit:cover}
 .photocap{text-align:center;font-size:12.5px;color:#6d8272;margin-top:4px}
-.decl{border:1px solid #b9d2bf;background:#f4f9f5;border-radius:8px;padding:11px 15px;font-size:15px;line-height:1.95;text-align:justify}
-.signs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:14px}
-.sig{text-align:center;font-size:14px;font-weight:600}
-.sigbox{height:82px;border:1.5px dashed #8ba892;border-radius:8px;cursor:pointer;overflow:hidden;background:#fff;margin-bottom:5px}
+.decl{border:1px solid #b9d2bf;background:#f4f9f5;border-radius:8px;padding:11px 15px;font-size:15.5px;line-height:1.9;text-align:justify}
+.signs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:13px}
+.sig{text-align:center;font-size:14.5px;font-weight:600}
+.sigbox{height:80px;border:1.5px dashed #8ba892;border-radius:8px;cursor:pointer;overflow:hidden;background:#fff;margin-bottom:5px}
 .sigbox img{width:100%;height:100%;object-fit:contain}
 .panel{background:#fff;border:1px solid #cfddd2;border-radius:12px;padding:14px;margin-top:14px}
 .panel h2{margin:0 0 8px;font-size:17px;color:#0d4d2e}
@@ -39,14 +40,18 @@ input[type=checkbox]{width:auto}
 .mbox{background:#fff;border-radius:12px;padding:14px;width:min(94vw,560px)}
 #pad{width:100%;height:220px;border:1.5px dashed #8ba892;border-radius:8px;touch-action:none;background:#fff}
 @media(max-width:700px){.row,.three,.toprow{grid-template-columns:1fr}.mname{font-size:31px}.pgrid{grid-template-columns:1fr 112px}.photo{width:112px;height:144px}.signs{grid-template-columns:1fr}}
-@media print{@page{size:A4;margin:8mm}body{background:#fff}.actions,.panel{display:none!important}
-.wrap{margin:0;padding:0;max-width:none}.sheet{border:0;box-shadow:none;padding:0}
-.mname{font-size:36px}.sname{font-size:17px}.bismillah{font-size:18px}
-.sec{margin:10px 0 6px;padding:3px 8px;font-size:14px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.ftitle{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.f label{font-size:12.5px}input,select{font-size:13px;padding:2px}
-.row{gap:5px 12px}.photo{width:35mm;height:45mm}.pgrid{grid-template-columns:1fr 35mm}
-.decl{font-size:13px;line-height:1.75;padding:7px 10px}.sigbox{height:64px}}
+@media print{@page{size:A4 portrait;margin:5mm}html,body{width:200mm;height:287mm;overflow:hidden}
+body{background:#fff}.actions,.panel,.noPrint{display:none!important}
+.wrap{margin:0;padding:0;max-width:none}.sheet{border:0;box-shadow:none;padding:0;border-radius:0}
+.mast{padding-bottom:4px}.bismillah{font-size:16px;line-height:1.2}.mname{font-size:34px;line-height:1.2}
+.sname{font-size:16px;line-height:1.25}.addr{font-size:13px}.ftitle{font-size:16px;margin-top:3px;padding:1px 30px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.toprow{margin:6px 0 1px;gap:3px 10px}
+.sec{margin:6px 0 3px;padding:2px 8px;font-size:14.5px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.f label{font-size:13px}input,select{font-size:13.5px;padding:1px 2px;line-height:1.35}
+.row{gap:3px 12px}.photo{width:29mm;height:37mm}.pgrid{grid-template-columns:1fr 29mm;gap:12px}
+.photocap{font-size:11px;margin-top:1px}
+.decl{font-size:13px;line-height:1.55;padding:5px 9px}
+.signs{margin-top:7px}.sig{font-size:12.5px}.sigbox{height:46px;margin-bottom:2px}}
 </style></head><body><div class="wrap">
 <main class="sheet">
 <div class="mast"><div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
@@ -54,7 +59,6 @@ input[type=checkbox]{width:auto}
 <div class="sname">কওমী ও এতিমখানা মাদ্রাসা</div>
 <div class="addr">বড়াইল, নান্দাইল, ময়মনসিংহ</div>
 <div><span class="ftitle">ছাত্র ভর্তি ফরম</span></div></div>
-
 <div class="toprow">
 <div class="f"><label>ফরম নং:</label><input data-f="formNo" readonly></div>
 <div class="f"><label>শিক্ষাবর্ষ:</label><input data-f="year" value="২০২৭"></div>
@@ -63,7 +67,6 @@ input[type=checkbox]{width:auto}
 <div class="f"><label>জামাত/শ্রেণি:</label><input data-f="class"></div>
 <div class="f"><label>ধরন:</label><select data-f="residence"><option>আবাসিক</option><option>অনাবাসিক</option></select></div>
 </div>
-
 <div class="sec">১। ছাত্রের ব্যক্তিগত তথ্য</div>
 <div class="pgrid"><div class="row">
 <div class="f full"><label>ছাত্রের নাম (বাংলা):</label><input data-f="name"></div>
@@ -76,7 +79,6 @@ input[type=checkbox]{width:auto}
 </div><div><div class="photo" id="studentPhoto" onclick="pickPhoto()">ছবি<br>ট্যাপ করুন</div>
 <div class="photocap">পাসপোর্ট সাইজ ছবি</div>
 <input hidden type="file" id="photoFile" accept="image/*" onchange="setPhoto(event)"></div></div>
-
 <div class="sec">২। পিতা-মাতা ও অভিভাবক</div><div class="row">
 <div class="f"><label>পিতার নাম:</label><input data-f="father"></div>
 <div class="f"><label>পিতার পেশা:</label><input data-f="fatherJob"></div>
@@ -88,7 +90,6 @@ input[type=checkbox]{width:auto}
 <div class="f"><label>অভিভাবকের আইডি নং:</label><input data-f="gid"></div>
 <div class="f full"><label>জরুরি যোগাযোগ:</label><input data-f="emergency"></div>
 </div>
-
 <div class="sec">৩। ঠিকানা</div><div class="row">
 <div class="f"><label>বিভাগ:</label><select data-f="division" id="division" onchange="fillDistrict()"></select></div>
 <div class="f"><label>জেলা:</label><select data-f="district" id="district" onchange="fillUpazila()"></select></div>
@@ -97,17 +98,15 @@ input[type=checkbox]{width:auto}
 <div class="f"><label>গ্রাম:</label><input data-f="village" oninput="copyAddr()"></div>
 <div class="f"><label>ডাকঘর:</label><input data-f="post" oninput="copyAddr()"></div>
 <div class="f full"><label>বর্তমান ঠিকানা:</label><input data-f="presentAddr" oninput="copyAddr()"></div>
-<div class="f full"><label><input type="checkbox" id="sameAddr" onchange="copyAddr()"> স্থায়ী ঠিকানা বর্তমান ঠিকানার মতোই</label></div>
+<div class="f full noPrint"><label><input type="checkbox" id="sameAddr" onchange="copyAddr()"> স্থায়ী ঠিকানা বর্তমান ঠিকানার মতোই</label></div>
 <div class="f full"><label>স্থায়ী ঠিকানা:</label><input data-f="permanentAddr"></div>
 </div>
-
 <div class="sec">৪। পূর্বের শিক্ষা</div><div class="row">
 <div class="f"><label>পূর্বের মাদ্রাসার নাম:</label><input data-f="previous"></div>
 <div class="f"><label>পূর্বের মাদ্রাসার ঠিকানা:</label><input data-f="previousAddr"></div>
 <div class="f"><label>সর্বশেষ জামাত:</label><input data-f="previousClass"></div>
 <div class="f"><label>ছাড়পত্র/সনদ:</label><select data-f="certificate"><option>নেই</option><option>আছে</option></select></div>
 </div>
-
 <div class="sec">৫। ভর্তি পরীক্ষার নম্বর</div><div class="row three">
 <div class="f"><label>নূরানী:</label><input class="mark" data-f="nurani" type="number"></div>
 <div class="f"><label>নাজেরা:</label><input class="mark" data-f="nazera" type="number"></div>
@@ -119,164 +118,56 @@ input[type=checkbox]{width:auto}
 <div class="f"><label>ফলাফল:</label><select data-f="result"><option>অপেক্ষমাণ</option><option>উত্তীর্ণ</option><option>অনুত্তীর্ণ</option></select></div>
 <div class="f"><label>পরীক্ষকের মন্তব্য:</label><input data-f="comment"></div>
 </div>
-
 <div class="sec">৬। অভিভাবকের অঙ্গীকারনামা</div>
 <div class="decl">আমি অঙ্গীকার করিতেছি যে, আমার সন্তান/পোষ্য মাদ্রাসার সকল নিয়মকানুন মানিয়া চলিবে। মাদ্রাসার নির্ধারিত বেতন ও অন্যান্য খরচ যথাসময়ে পরিশোধ করিব। ছাত্রের কোনো আচরণে মাদ্রাসার শৃঙ্খলা ভঙ্গ হইলে কর্তৃপক্ষের সিদ্ধান্ত মানিয়া লইব। উপরে প্রদত্ত সকল তথ্য সঠিক।</div>
-
 <div class="signs">
 <div class="sig"><div class="sigbox" id="sig1" onclick="openPad('sig1')"></div>ছাত্রের স্বাক্ষর</div>
 <div class="sig"><div class="sigbox" id="sig2" onclick="openPad('sig2')"></div>অভিভাবকের স্বাক্ষর</div>
 <div class="sig"><div class="sigbox" id="sig3" onclick="openPad('sig3')"></div>মুহতামিম সাহেবের স্বাক্ষর</div>
 </div>
-
-<div class="row three" style="margin-top:12px">
+<div class="row three" style="margin-top:9px">
 <div class="f"><label>ভর্তি অনুমোদন:</label><input data-f="approval"></div>
 <div class="f"><label>রেজিস্টার নং:</label><input data-f="register"></div>
 <div class="f"><label>অফিস মন্তব্য:</label><input data-f="office"></div>
 </div>
 </main>
-
 <div class="actions">
 <button onclick="newForm()">নতুন ফরম</button>
 <button onclick="saveForm()">তথ্য সংরক্ষণ</button>
-<button class="gold" onclick="window.print()">PDF ডাউনলোড / প্রিন্ট</button>
+<button class="gold" onclick="printColor()">রঙিন PDF / প্রিন্ট</button>
+<button class="black" onclick="printBW()">সাদা-কালো PDF / প্রিন্ট</button>
 <button class="alt" onclick="backup()">ব্যাকআপ ডাউনলোড</button>
 </div>
-
 <section class="panel"><h2>সংরক্ষিত ভর্তি তালিকা · মোট: <span id="count">০</span> জন</h2>
 <div class="f"><label>নাম খুঁজুন:</label><input id="search" oninput="refresh()" placeholder="বাংলা / English নাম"></div>
 <div class="saved" id="list" style="margin-top:8px"></div></section>
 </div>
-
-<div id="modal"><div class="mbox">
-<b>এইখানে স্বাক্ষর আঁকুন</b>
+<div id="modal"><div class="mbox"><b>এইখানে স্বাক্ষর আঁকুন</b>
 <canvas id="pad" width="520" height="220"></canvas>
 <div class="actions"><button onclick="savePad()">স্বাক্ষর বসান</button>
 <button class="alt" onclick="clearPad()">মুছুন</button>
 <button class="alt" onclick="closePad()">বন্ধ করুন</button></div>
 </div></div>
-
 <script>
 const KEY='borail_admission_beautiful_v2';
 const ADDR={
-'ময়মনসিংহ':{'ময়মনসিংহ':['ময়মনসিংহ সদর','নান্দাইল','ত্রিশাল','ভালুকা','গফরগাঁও','ঈশ্বরগঞ্জ','ফুলপুর','হালুয়াঘাট','ধোবাউড়া','গৌরীপুর','মুক্তাগাছা','ফুলবাড়ীয়া','তারাকান্দা'],
-'নেত্রকোণা':['নেত্রকোণা সদর','কেন্দুয়া','আটপাড়া','মদন','মোহনগঞ্জ','খালিয়াজুরী','কলমাকান্দা','দুর্গাপুর','পূর্বধলা','বারহাট্টা'],
-'জামালপুর':['জামালপুর সদর','মেলান্দহ','ইসলামপুর','দেওয়ানগঞ্জ','সরিষাবাড়ী','মাদারগঞ্জ','বকশীগঞ্জ'],
-'শেরপুর':['শেরপুর সদর','নালিতাবাড়ী','নকলা','ঝিনাইগাতী','শ্রীবরদী']},
-'ঢাকা':{'ঢাকা':['ঢাকা সদর','সাভার','ধামরাই','কেরানীগঞ্জ','নবাবগঞ্জ','দোহার'],
-'কিশোরগঞ্জ':['কিশোরগঞ্জ সদর','হোসেনপুর','পাকুন্দিয়া','কটিয়াদী','বাজিতপুর','কুলিয়ারচর','ভৈরব','করিমগঞ্জ','তাড়াইল','ইটনা','মিঠামইন','অষ্টগ্রাম','নিকলী'],
-'টাঙ্গাইল':['টাঙ্গাইল সদর','কালিহাতী','ঘাটাইল','মধুপুর','গোপালপুর','ভূঞাপুর','দেলদুয়ার','নাগরপুর','মির্জাপুর','বাসাইল','সখিপুর','ধনবাড়ী'],
-'গাজীপুর':['গাজীপুর সদর','কালিয়াকৈর','কাপাসিয়া','শ্রীপুর','কালীগঞ্জ'],
-'নারায়ণগঞ্জ':['নারায়ণগঞ্জ সদর','আড়াইহাজার','বন্দর','রূপগঞ্জ','সোনারগাঁ'],
-'নরসিংদী':['নরসিংদী সদর','পলাশ','শিবপুর','মনোহরদী','বেলাবো','রায়পুরা'],
-'মানিকগঞ্জ':['মানিকগঞ্জ সদর','সিংগাইর','শিবালয়','সাটুরিয়া','হরিরামপুর','ঘিওর','দৌলতপুর'],
-'মুন্সীগঞ্জ':['মুন্সীগঞ্জ সদর','শ্রীনগর','সিরাজদিখান','লৌহজং','গজারিয়া','টঙ্গীবাড়ী'],
-'ফরিদপুর':['ফরিদপুর সদর','বোয়ালমারী','আলফাডাঙ্গা','মধুখালী','নগরকান্দা','ভাঙ্গা','সদরপুর','চরভদ্রাসন','সালথা'],
-'রাজবাড়ী':['রাজবাড়ী সদর','গোয়ালন্দ','পাংশা','বালিয়াকান্দি','কালুখালী'],
-'গোপালগঞ্জ':['গোপালগঞ্জ সদর','কাশিয়ানী','টুঙ্গিপাড়া','কোটালীপাড়া','মুকসুদপুর'],
-'মাদারীপুর':['মাদারীপুর সদর','শিবচর','কালকিনি','রাজৈর'],
-'শরীয়তপুর':['শরীয়তপুর সদর','নড়িয়া','জাজিরা','গোসাইরহাট','ভেদরগঞ্জ','ডামুড্যা']},
-'চট্টগ্রাম':{'চট্টগ্রাম':['চট্টগ্রাম সদর','পটিয়া','রাউজান','হাটহাজারী','ফটিকছড়ি','সীতাকুণ্ড','মীরসরাই','সন্দ্বীপ','আনোয়ারা','বাঁশখালী','সাতকানিয়া','লোহাগাড়া','চন্দনাইশ','বোয়ালখালী','রাঙ্গুনিয়া'],
-'কুমিল্লা':['কুমিল্লা সদর','দাউদকান্দি','মুরাদনগর','হোমনা','তিতাস','দেবীদ্বার','ব্রাহ্মণপাড়া','বুড়িচং','চান্দিনা','লাকসাম','নাঙ্গলকোট','চৌদ্দগ্রাম','মনোহরগঞ্জ','বরুড়া','মেঘনা','আদর্শ সদর'],
-'ব্রাহ্মণবাড়িয়া':['ব্রাহ্মণবাড়িয়া সদর','আশুগঞ্জ','সরাইল','নাসিরনগর','নবীনগর','বাঞ্ছারামপুর','কসবা','আখাউড়া','বিজয়নগর'],
-'নোয়াখালী':['নোয়াখালী সদর','বেগমগঞ্জ','চাটখিল','কোম্পানীগঞ্জ','হাতিয়া','সেনবাগ','সুবর্ণচর','কবিরহাট','সোনাইমুড়ী'],
-'ফেনী':['ফেনী সদর','দাগনভূঞা','ছাগলনাইয়া','পরশুরাম','ফুলগাজী','সোনাগাজী'],
-'লক্ষ্মীপুর':['লক্ষ্মীপুর সদর','রায়পুর','রামগঞ্জ','রামগতি','কমলনগর'],
-'চাঁদপুর':['চাঁদপুর সদর','হাইমচর','কচুয়া','শাহরাস্তি','ফরিদগঞ্জ','হাজীগঞ্জ','মতলব উত্তর','মতলব দক্ষিণ'],
-'কক্সবাজার':['কক্সবাজার সদর','চকরিয়া','পেকুয়া','মহেশখালী','কুতুবদিয়া','উখিয়া','টেকনাফ','রামু'],
-'খাগড়াছড়ি':['খাগড়াছড়ি সদর','দীঘিনালা','পানছড়ি','লক্ষ্মীছড়ি','মহালছড়ি','মানিকছড়ি','রামগড়','মাটিরাঙ্গা','গুইমারা'],
-'রাঙ্গামাটি':['রাঙ্গামাটি সদর','কাপ্তাই','কাউখালী','বাঘাইছড়ি','বরকল','লংগদু','রাজস্থলী','বিলাইছড়ি','জুরাছড়ি','নানিয়ারচর'],
-'বান্দরবান':['বান্দরবান সদর','রুমা','থানচি','লামা','আলীকদম','নাইক্ষ্যংছড়ি','রোয়াংছড়ি']},
-'রাজশাহী':{'রাজশাহী':['রাজশাহী সদর','পবা','গোদাগাড়ী','তানোর','মোহনপুর','বাগমারা','দুর্গাপুর','পুঠিয়া','চারঘাট','বাঘা'],
-'বগুড়া':['বগুড়া সদর','শাজাহানপুর','শেরপুর','ধুনট','গাবতলী','সারিয়াকান্দি','সোনাতলা','শিবগঞ্জ','কাহালু','দুপচাঁচিয়া','আদমদীঘি','নন্দীগ্রাম'],
-'পাবনা':['পাবনা সদর','ঈশ্বরদী','আটঘরিয়া','চাটমোহর','ভাঙ্গুড়া','ফরিদপুর','সাঁথিয়া','সুজানগর','বেড়া'],
-'সিরাজগঞ্জ':['সিরাজগঞ্জ সদর','কাজিপুর','রায়গঞ্জ','তাড়াশ','উল্লাপাড়া','শাহজাদপুর','কামারখন্দ','বেলকুচি','চৌহালী'],
-'নাটোর':['নাটোর সদর','সিংড়া','বড়াইগ্রাম','বাগাতিপাড়া','লালপুর','গুরুদাসপুর','নলডাঙ্গা'],
-'নওগাঁ':['নওগাঁ সদর','রাণীনগর','আত্রাই','বদলগাছী','মহাদেবপুর','পত্নীতলা','ধামইরহাট','সাপাহার','পোরশা','নিয়ামতপুর','মান্দা'],
-'জয়পুরহাট':['জয়পুরহাট সদর','পাঁচবিবি','আক্কেলপুর','ক্ষেতলাল','কালাই'],
-'চাঁপাইনবাবগঞ্জ':['চাঁপাইনবাবগঞ্জ সদর','শিবগঞ্জ','গোমস্তাপুর','নাচোল','ভোলাহাট']},
-'খুলনা':{'খুলনা':['খুলনা সদর','দুমুরিয়া','ফুলতলা','দিঘলিয়া','রূপসা','তেরখাদা','বটিয়াঘাটা','দাকোপ','পাইকগাছা','কয়রা'],
-'যশোর':['যশোর সদর','অভয়নগর','বাঘারপাড়া','চৌগাছা','ঝিকরগাছা','কেশবপুর','মনিরামপুর','শার্শা'],
-'কুষ্টিয়া':['কুষ্টিয়া সদর','কুমারখালী','খোকসা','মিরপুর','ভেড়ামারা','দৌলতপুর'],
-'ঝিনাইদহ':['ঝিনাইদহ সদর','শৈলকুপা','হরিণাকুণ্ডু','কালীগঞ্জ','কোটচাঁদপুর','মহেশপুর'],
-'মাগুরা':['মাগুরা সদর','শ্রীপুর','শালিখা','মহম্মদপুর'],
-'নড়াইল':['নড়াইল সদর','লোহাগড়া','কালিয়া'],
-'চুয়াডাঙ্গা':['চুয়াডাঙ্গা সদর','আলমডাঙ্গা','দামুড়হুদা','জীবননগর'],
-'মেহেরপুর':['মেহেরপুর সদর','গাংনী','মুজিবনগর'],
-'সাতক্ষীরা':['সাতক্ষীরা সদর','তালা','কলারোয়া','পাটকেলঘাটা','আশাশুনি','দেবহাটা','কালিগঞ্জ','শ্যামনগর'],
-'বাগেরহাট':['বাগেরহাট সদর','ফকিরহাট','মোল্লাহাট','চিতলমারী','কচুয়া','মোড়েলগঞ্জ','শরণখোলা','রামপাল','মংলা']},
-'বরিশাল':{'বরিশাল':['বরিশাল সদর','বাকেরগঞ্জ','বাবুগঞ্জ','উজিরপুর','বানারীপাড়া','গৌরনদী','আগৈলঝাড়া','মেহেন্দিগঞ্জ','মুলাদী','হিজলা'],
-'পটুয়াখালী':['পটুয়াখালী সদর','দুমকি','বাউফল','দশমিনা','কলাপাড়া','মির্জাগঞ্জ','গলাচিপা','রাঙ্গাবালী'],
-'ভোলা':['ভোলা সদর','দৌলতখান','বোরহানউদ্দিন','তজুমদ্দিন','লালমোহন','চরফ্যাশন','মনপুরা'],
-'পিরোজপুর':['পিরোজপুর সদর','নাজিরপুর','স্বরূপকাঠি','ভাণ্ডারিয়া','কাউখালী','মঠবাড়িয়া','ইন্দুরকানী'],
-'ঝালকাঠি':['ঝালকাঠি সদর','নলছিটি','রাজাপুর','কাঁঠালিয়া'],
-'বরগুনা':['বরগুনা সদর','আমতলী','তালতলী','পাথরঘাটা','বেতাগী','বামনা']},
-'সিলেট':{'সিলেট':['সিলেট সদর','গোলাপগঞ্জ','বিয়ানীবাজার','জকিগঞ্জ','কানাইঘাট','কোম্পানীগঞ্জ','গোয়াইনঘাট','জৈন্তাপুর','ফেঞ্চুগঞ্জ','বালাগঞ্জ','বিশ্বনাথ','ওসমানীনগর','দক্ষিণ সুরমা'],
-'মৌলভীবাজার':['মৌলভীবাজার সদর','রাজনগর','কুলাউড়া','কমলগঞ্জ','শ্রীমঙ্গল','বড়লেখা','জুড়ী'],
-'হবিগঞ্জ':['হবিগঞ্জ সদর','শায়েস্তাগঞ্জ','নবীগঞ্জ','বাহুবল','চুনারুঘাট','মাধবপুর','লাখাই','বানিয়াচং','আজমিরীগঞ্জ'],
-'সুনামগঞ্জ':['সুনামগঞ্জ সদর','দক্ষিণ সুনামগঞ্জ','বিশ্বম্ভরপুর','ছাতক','জগন্নাথপুর','দোয়ারাবাজার','তাহিরপুর','ধর্মপাশা','জামালগঞ্জ','শাল্লা','দিরাই']},
-'রংপুর':{'রংপুর':['রংপুর সদর','গঙ্গাচড়া','তারাগঞ্জ','বদরগঞ্জ','মিঠাপুকুর','পীরগঞ্জ','কাউনিয়া','পীরগাছা'],
-'দিনাজপুর':['দিনাজপুর সদর','বিরল','বোচাগঞ্জ','কাহারোল','বীরগঞ্জ','খানসামা','চিরিরবন্দর','পার্বতীপুর','ফুলবাড়ী','হাকিমপুর','বিরামপুর','নবাবগঞ্জ','ঘোড়াঘাট'],
-'কুড়িগ্রাম':['কুড়িগ্রাম সদর','নাগেশ্বরী','ভূরুঙ্গামারী','ফুলবাড়ী','রাজারহাট','উলিপুর','চিলমারী','রৌমারী','চর রাজিবপুর'],
-'গাইবান্ধা':['গাইবান্ধা সদর','সাদুল্লাপুর','পলাশবাড়ী','গোবিন্দগঞ্জ','সুন্দরগঞ্জ','সাঘাটা','ফুলছড়ি'],
-'নীলফামারী':['নীলফামারী সদর','সৈয়দপুর','জলঢাকা','কিশোরগঞ্জ','ডোমার','ডিমলা'],
-'লালমনিরহাট':['লালমনিরহাট সদর','আদিতমারী','কালীগঞ্জ','হাতীবান্ধা','পাটগ্রাম'],
-'ঠাকুরগাঁও':['ঠাকুরগাঁও সদর','পীরগঞ্জ','রাণীশংকৈল','হরিপুর','বালিয়াডাঙ্গী'],
-'পঞ্চগড়':['পঞ্চগড় সদর','দেবীগঞ্জ','বোদা','আটোয়ারী','তেঁতুলিয়া']}
-};
+'ময়মনসিংহ':{'ময়মনসিংহ':['ময়মনসিংহ সদর','নান্দাইল','ত্রিশাল','ভালুকা','গফরগাঁও','ঈশ্বরগঞ্জ','ফুলপুর','হালুয়াঘাট','ধোবাউড়া','গৌরীপুর','মুক্তাগাছা','ফুলবাড়ীয়া','তারাকান্দা'],'নেত্রকোণা':['নেত্রকোণা সদর','কেন্দুয়া','আটপাড়া','মদন','মোহনগঞ্জ','খালিয়াজুরী','কলমাকান্দা','দুর্গাপুর','পূর্বধলা','বারহাট্টা'],'জামালপুর':['জামালপুর সদর','মেলান্দহ','ইসলামপুর','দেওয়ানগঞ্জ','সরিষাবাড়ী','মাদারগঞ্জ','বকশীগঞ্জ'],'শেরপুর':['শেরপুর সদর','নালিতাবাড়ী','নকলা','ঝিনাইগাতী','শ্রীবরদী']},
+'ঢাকা':{'ঢাকা':['ঢাকা সদর','সাভার','ধামরাই','কেরানীগঞ্জ','নবাবগঞ্জ','দোহার'],'কিশোরগঞ্জ':['কিশোরগঞ্জ সদর','হোসেনপুর','পাকুন্দিয়া','কটিয়াদী','বাজিতপুর','কুলিয়ারচর','ভৈরব','করিমগঞ্জ','তাড়াইল','ইটনা','মিঠামইন','অষ্টগ্রাম','নিকলী'],'টাঙ্গাইল':['টাঙ্গাইল সদর','কালিহাতী','ঘাটাইল','মধুপুর','গোপালপুর','ভূঞাপুর','দেলদুয়ার','নাগরপুর','মির্জাপুর','বাসাইল','সখিপুর','ধনবাড়ী'],'গাজীপুর':['গাজীপুর সদর','কালিয়াকৈর','কাপাসিয়া','শ্রীপুর','কালীগঞ্জ'],'নারায়ণগঞ্জ':['নারায়ণগঞ্জ সদর','আড়াইহাজার','বন্দর','রূপগঞ্জ','সোনারগাঁ'],'নরসিংদী':['নরসিংদী সদর','পলাশ','শিবপুর','মনোহরদী','বেলাবো','রায়পুরা'],'মানিকগঞ্জ':['মানিকগঞ্জ সদর','সিংগাইর','শিবালয়','সাটুরিয়া','হরিরামপুর','ঘিওর','দৌলতপুর'],'মুন্সীগঞ্জ':['মুন্সীগঞ্জ সদর','শ্রীনগর','সিরাজদিখান','লৌহজং','গজারিয়া','টঙ্গীবাড়ী'],'ফরিদপুর':['ফরিদপুর সদর','বোয়ালমারী','আলফাডাঙ্গা','মধুখালী','নগরকান্দা','ভাঙ্গা','সদরপুর','চরভদ্রাসন','সালথা'],'রাজবাড়ী':['রাজবাড়ী সদর','গোয়ালন্দ','পাংশা','বালিয়াকান্দি','কালুখালী'],'গোপালগঞ্জ':['গোপালগঞ্জ সদর','কাশিয়ানী','টুঙ্গিপাড়া','কোটালীপাড়া','মুকসুদপুর'],'মাদারীপুর':['মাদারীপুর সদর','শিবচর','কালকিনি','রাজৈর'],'শরীয়তপুর':['শরীয়তপুর সদর','নড়িয়া','জাজিরা','গোসাইরহাট','ভেদরগঞ্জ','ডামুড্যা']},
+'চট্টগ্রাম':{'চট্টগ্রাম':['চট্টগ্রাম সদর','পটিয়া','রাউজান','হাটহাজারী','ফটিকছড়ি','সীতাকুণ্ড','মীরসরাই','সন্দ্বীপ','আনোয়ারা','বাঁশখালী','সাতকানিয়া','লোহাগাড়া','চন্দনাইশ','বোয়ালখালী','রাঙ্গুনিয়া'],'কুমিল্লা':['কুমিল্লা সদর','দাউদকান্দি','মুরাদনগর','হোমনা','তিতাস','দেবীদ্বার','ব্রাহ্মণপাড়া','বুড়িচং','চান্দিনা','লাকসাম','নাঙ্গলকোট','চৌদ্দগ্রাম','মনোহরগঞ্জ','বরুড়া','মেঘনা','আদর্শ সদর'],'ব্রাহ্মণবাড়িয়া':['ব্রাহ্মণবাড়িয়া সদর','আশুগঞ্জ','সরাইল','নাসিরনগর','নবীনগর','বাঞ্ছারামপুর','কসবা','আখাউড়া','বিজয়নগর'],'নোয়াখালী':['নোয়াখালী সদর','বেগমগঞ্জ','চাটখিল','কোম্পানীগঞ্জ','হাতিয়া','সেনবাগ','সুবর্ণচর','কবিরহাট','সোনাইমুড়ী'],'ফেনী':['ফেনী সদর','দাগনভূঞা','ছাগলনাইয়া','পরশুরাম','ফুলগাজী','সোনাগাজী'],'লক্ষ্মীপুর':['লক্ষ্মীপুর সদর','রায়পুর','রামগঞ্জ','রামগতি','কমলনগর'],'চাঁদপুর':['চাঁদপুর সদর','হাইমচর','কচুয়া','শাহরাস্তি','ফরিদগঞ্জ','হাজীগঞ্জ','মতলব উত্তর','মতলব দক্ষিণ'],'কক্সবাজার':['কক্সবাজার সদর','চকরিয়া','পেকুয়া','মহেশখালী','কুতুবদিয়া','উখিয়া','টেকনাফ','রামু'],'খাগড়াছড়ি':['খাগড়াছড়ি সদর','দীঘিনালা','পানছড়ি','লক্ষ্মীছড়ি','মহালছড়ি','মানিকছড়ি','রামগড়','মাটিরাঙ্গা','গুইমারা'],'রাঙ্গামাটি':['রাঙ্গামাটি সদর','কাপ্তাই','কাউখালী','বাঘাইছড়ি','বরকল','লংগদু','রাজস্থলী','বিলাইছড়ি','জুরাছড়ি','নানিয়ারচর'],'বান্দরবান':['বান্দরবান সদর','রুমা','থানচি','লামা','আলীকদম','নাইক্ষ্যংছড়ি','রোয়াংছড়ি']},
+'রাজশাহী':{'রাজশাহী':['রাজশাহী সদর','পবা','গোদাগাড়ী','তানোর','মোহনপুর','বাগমারা','দুর্গাপুর','পুঠিয়া','চারঘাট','বাঘা'],'বগুড়া':['বগুড়া সদর','শাজাহানপুর','শেরপুর','ধুনট','গাবতলী','সারিয়াকান্দি','সোনাতলা','শিবগঞ্জ','কাহালু','দুপচাঁচিয়া','আদমদীঘি','নন্দীগ্রাম'],'পাবনা':['পাবনা সদর','ঈশ্বরদী','আটঘরিয়া','চাটমোহর','ভাঙ্গুড়া','ফরিদপুর','সাঁথিয়া','সুজানগর','বেড়া'],'সিরাজগঞ্জ':['সিরাজগঞ্জ সদর','কাজিপুর','রায়গঞ্জ','তাড়াশ','উল্লাপাড়া','শাহজাদপুর','কামারখন্দ','বেলকুচি','চৌহালী'],'নাটোর':['নাটোর সদর','সিংড়া','বড়াইগ্রাম','বাগাতিপাড়া','লালপুর','গুরুদাসপুর','নলডাঙ্গা'],'নওগাঁ':['নওগাঁ সদর','রাণীনগর','আত্রাই','বদলগাছী','মহাদেবপুর','পত্নীতলা','ধামইরহাট','সাপাহার','পোরশা','নিয়ামতপুর','মান্দা'],'জয়পুরহাট':['জয়পুরহাট সদর','পাঁচবিবি','আক্কেলপুর','ক্ষেতলাল','কালাই'],'চাঁপাইনবাবগঞ্জ':['চাঁপাইনবাবগঞ্জ সদর','শিবগঞ্জ','গোমস্তাপুর','নাচোল','ভোলাহাট']},
+'খুলনা':{'খুলনা':['খুলনা সদর','দুমুরিয়া','ফুলতলা','দিঘলিয়া','রূপসা','তেরখাদা','বটিয়াঘাটা','দাকোপ','পাইকগাছা','কয়রা'],'যশোর':['যশোর সদর','অভয়নগর','বাঘারপাড়া','চৌগাছা','ঝিকরগাছা','কেশবপুর','মনিরামপুর','শার্শা'],'কুষ্টিয়া':['কুষ্টিয়া সদর','কুমারখালী','খোকসা','মিরপুর','ভেড়ামারা','দৌলতপুর'],'ঝিনাইদহ':['ঝিনাইদহ সদর','শৈলকুপা','হরিণাকুণ্ডু','কালীগঞ্জ','কোটচাঁদপুর','মহেশপুর'],'মাগুরা':['মাগুরা সদর','শ্রীপুর','শালিখা','মহম্মদপুর'],'নড়াইল':['নড়াইল সদর','লোহাগড়া','কালিয়া'],'চুয়াডাঙ্গা':['চুয়াডাঙ্গা সদর','আলমডাঙ্গা','দামুড়হুদা','জীবননগর'],'মেহেরপুর':['মেহেরপুর সদর','গাংনী','মুজিবনগর'],'সাতক্ষীরা':['সাতক্ষীরা সদর','তালা','কলারোয়া','পাটকেলঘাটা','আশাশুনি','দেবহাটা','কালিগঞ্জ','শ্যামনগর'],'বাগেরহাট':['বাগেরহাট সদর','ফকিরহাট','মোল্লাহাট','চিতলমারী','কচুয়া','মোড়েলগঞ্জ','শরণখোলা','রামপাল','মংলা']},
+'বরিশাল':{'বরিশাল':['বরিশাল সদর','বাকেরগঞ্জ','বাবুগঞ্জ','উজিরপুর','বানারীপাড়া','গৌরনদী','আগৈলঝাড়া','মেহেন্দিগঞ্জ','মুলাদী','হিজলা'],'পটুয়াখালী':['পটুয়াখালী সদর','দুমকি','বাউফল','দশমিনা','কলাপাড়া','মির্জাগঞ্জ','গলাচিপা','রাঙ্গাবালী'],'ভোলা':['ভোলা সদর','দৌলতখান','বোরহানউদ্দিন','তজুমদ্দিন','লালমোহন','চরফ্যাশন','মনপুরা'],'পিরোজপুর':['পিরোজপুর সদর','নাজিরপুর','স্বরূপকাঠি','ভাণ্ডারিয়া','কাউখালী','মঠবাড়িয়া','ইন্দুরকানী'],'ঝালকাঠি':['ঝালকাঠি সদর','নলছিটি','রাজাপুর','কাঁঠালিয়া'],'বরগুনা':['বরগুনা সদর','আমতলী','তালতলী','পাথরঘাটা','বেতাগী','বামনা']},
+'সিলেট':{'সিলেট':['সিলেট সদর','গোলাপগঞ্জ','বিয়ানীবাজার','জকিগঞ্জ','কানাইঘাট','কোম্পানীগঞ্জ','গোয়াইনঘাট','জৈন্তাপুর','ফেঞ্চুগঞ্জ','বালাগঞ্জ','বিশ্বনাথ','ওসমানীনগর','দক্ষিণ সুরমা'],'মৌলভীবাজার':['মৌলভীবাজার সদর','রাজনগর','কুলাউড়া','কমলগঞ্জ','শ্রীমঙ্গল','বড়লেখা','জুড়ী'],'হবিগঞ্জ':['হবিগঞ্জ সদর','শায়েস্তাগঞ্জ','নবীগঞ্জ','বাহুবল','চুনারুঘাট','মাধবপুর','লাখাই','বানিয়াচং','আজমিরীগঞ্জ'],'সুনামগঞ্জ':['সুনামগঞ্জ সদর','দক্ষিণ সুনামগঞ্জ','বিশ্বম্ভরপুর','ছাতক','জগন্নাথপুর','দোয়ারাবাজার','তাহিরপুর','ধর্মপাশা','জামালগঞ্জ','শাল্লা','দিরাই']},
+'রংপুর':{'রংপুর':['রংপুর সদর','গঙ্গাচড়া','তারাগঞ্জ','বদরগঞ্জ','মিঠাপুকুর','পীরগঞ্জ','কাউনিয়া','পীরগাছা'],'দিনাজপুর':['দিনাজপুর সদর','বিরল','বোচাগঞ্জ','কাহারোল','বীরগঞ্জ','খানসামা','চিরিরবন্দর','পার্বতীপুর','ফুলবাড়ী','হাকিমপুর','বিরামপুর','নবাবগঞ্জ','ঘোড়াঘাট'],'কুড়িগ্রাম':['কুড়িগ্রাম সদর','নাগেশ্বরী','ভূরুঙ্গামারী','ফুলবাড়ী','রাজারহাট','উলিপুর','চিলমারী','রৌমারী','চর রাজিবপুর'],'গাইবান্ধা':['গাইবান্ধা সদর','সাদুল্লাপুর','পলাশবাড়ী','গোবিন্দগঞ্জ','সুন্দরগঞ্জ','সাঘাটা','ফুলছড়ি'],'নীলফামারী':['নীলফামারী সদর','সৈয়দপুর','জলঢাকা','কিশোরগঞ্জ','ডোমার','ডিমলা'],'লালমনিরহাট':['লালমনিরহাট সদর','আদিতমারী','কালীগঞ্জ','হাতীবান্ধা','পাটগ্রাম'],'ঠাকুরগাঁও':['ঠাকুরগাঁও সদর','পীরগঞ্জ','রাণীশংকৈল','হরিপুর','বালিয়াডাঙ্গী'],'পঞ্চগড়':['পঞ্চগড় সদর','দেবীগঞ্জ','বোদা','আটোয়ারী','তেঁতুলিয়া']}};
 let data=JSON.parse(localStorage.getItem(KEY)||'[]'),active=null,imgs={},curSig=null;
-const q=s=>document.querySelector(s),qa=s=>[...document.querySelectorAll(s)];
-const val=k=>q('[data-f="'+k+'"]').value;
+const q=s=>document.querySelector(s),qa=s=>[...document.querySelectorAll(s)],val=k=>q('[data-f="'+k+'"]').value;
 function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function opts(el,list,sel){el.innerHTML=list.map(x=>'<option'+(x===sel?' selected':'')+'>'+x+'</option>').join('')}
 function fillDivision(sel){opts(q('#division'),Object.keys(ADDR),sel||'ময়মনসিংহ');fillDistrict()}
 function fillDistrict(sel){let d=q('#division').value;opts(q('#district'),Object.keys(ADDR[d]||{}),sel||'ময়মনসিংহ');fillUpazila()}
-function fillUpazila(sel){let d=q('#division').value,j=q('#district').value;
-opts(q('#upazila'),(ADDR[d]&&ADDR[d][j])||[],sel||'নান্দাইল');copyAddr()}
-function copyAddr(){if(!q('#sameAddr').checked)return;
-let a=[val('presentAddr'),val('village'),val('post'),val('union'),val('upazila'),val('district'),val('division')].filter(Boolean).join(', ');
-q('[data-f="permanentAddr"]').value=a}
+function fillUpazila(sel){let d=q('#division').value,j=q('#district').value;opts(q('#upazila'),(ADDR[d]&&ADDR[d][j])||[],sel||'নান্দাইল');copyAddr()}
+function copyAddr(){if(!q('#sameAddr').checked)return;let a=[val('presentAddr'),val('village'),val('post'),val('union'),val('upazila'),val('district'),val('division')].filter(Boolean).join(', ');q('[data-f="permanentAddr"]').value=a}
 function calc(){let t=qa('.mark').reduce((a,i)=>a+(Number(i.value)||0),0);q('[data-f="total"]').value=t||''}
 qa('.mark').forEach(i=>i.addEventListener('input',calc));
-function pickPhoto(){q('#photoFile').click()}
-function setPhoto(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();
-r.onload=()=>{imgs.studentPhoto=r.result;q('#studentPhoto').innerHTML='<img src="'+r.result+'">'};r.readAsDataURL(f)}
-function newForm(){qa('[data-f]').forEach(i=>i.value='');q('#sameAddr').checked=false;fillDivision();
-q('[data-f="year"]').value='২০২৭';q('[data-f="date"]').value=new Date().toISOString().slice(0,10);
-let n=data.reduce((m,x)=>Math.max(m,parseInt(x.formNo)||0),0)+1;
-q('[data-f="formNo"]').value=String(n).padStart(4,'0');
-imgs={};active=null;q('#studentPhoto').innerHTML='ছবি<br>ট্যাপ করুন';
-['sig1','sig2','sig3'].forEach(id=>document.getElementById(id).innerHTML='');calc()}
-function saveForm(){if(!val('name').trim()){alert('ছাত্রের নাম লিখুন।');return}
-let o={id:active||String(Date.now()),imgs};qa('[data-f]').forEach(i=>o[i.dataset.f]=i.value);
-let i=data.findIndex(x=>x.id===o.id);if(i<0)data.push(o);else data[i]=o;active=o.id;
-try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){alert('ছবি বড় হওয়ায় সংরক্ষণ হয়নি।');return}
-refresh();alert('ভর্তি তথ্য সংরক্ষণ হয়েছে।')}
-function load(id){let o=data.find(x=>x.id===id);if(!o)return;active=id;
-qa('[data-f]').forEach(i=>i.value=o[i.dataset.f]||'');
-fillDivision(o.division);fillDistrict(o.district);fillUpazila(o.upazila);
-qa('[data-f]').forEach(i=>i.value=o[i.dataset.f]||'');imgs=o.imgs||{};
-q('#studentPhoto').innerHTML=imgs.studentPhoto?'<img src="'+imgs.studentPhoto+'">':'ছবি<br>ট্যাপ করুন';
-['sig1','sig2','sig3'].forEach(k=>document.getElementById(k).innerHTML=imgs[k]?'<img src="'+imgs[k]+'">':'');
-calc();scrollTo({top:0,behavior:'smooth'})}
-function refresh(){q('#count').textContent=data.length.toLocaleString('bn-BD');
-let s=q('#search').value.trim().toLowerCase();
-let rows=data.filter(x=>!s||(x.name||'').toLowerCase().includes(s)||(x.nameEn||'').toLowerCase().includes(s));
-q('#list').innerHTML=rows.slice().reverse().map(x=>'<button onclick="load(\''+x.id+'\')">'+esc(x.formNo)+' · '+esc(x.name)+' · '+esc(x.class)+'</button>').join('')||'কোনো ভর্তি সংরক্ষণ করা হয়নি।'}
-function backup(){let a=document.createElement('a');
-a.href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}));
-a.download='borail-madrasa-backup.json';a.click()}
-const pad=q('#pad'),ctx=pad.getContext('2d');let drawing=false;
-ctx.lineWidth=2.5;ctx.lineCap='round';ctx.strokeStyle='#123';
-function pos(e){let r=pad.getBoundingClientRect(),t=e.touches?e.touches[0]:e;
-return[(t.clientX-r.left)*pad.width/r.width,(t.clientY-r.top)*pad.height/r.height]}
-pad.addEventListener('pointerdown',e=>{drawing=true;let[x,y]=pos(e);ctx.beginPath();ctx.moveTo(x,y)});
-pad.addEventListener('pointermove',e=>{if(!drawing)return;let[x,y]=pos(e);ctx.lineTo(x,y);ctx.stroke()});
-addEventListener('pointerup',()=>drawing=false);
-function openPad(id){curSig=id;q('#modal').style.display='flex';clearPad()}
-function clearPad(){ctx.clearRect(0,0,pad.width,pad.height)}
-function closePad(){q('#modal').style.display='none'}
-function savePad(){imgs[curSig]=pad.toDataURL();document.getElementById(curSig).innerHTML='<img src="'+imgs[curSig]+'">';closePad()}
-newForm();refresh();
-</script></body></html>
-বসাইয়া *Commit* কইরা ফরমের ছবি পাঠাইয়েন হুজুর।
+function printColor(){document.body.classList.remove('bw');window.print()}
+function printBW(){document.body.classList.add('bw');window.print();setTimeout(()=>document.body.cla
