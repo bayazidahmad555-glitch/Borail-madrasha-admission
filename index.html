@@ -1,3 +1,4 @@
+হুজুর, বোতামগুলা ফরমের নিচে নিয়া গেলাম, আর উপরে আমার লেখা এই কোডে নাই। আগেরবার লেখা উঠছিল কারণ আমার কথাসহ কপি হইছিল। এইবার *শুধু কালো বাক্সের ভিতরটা* কপি করবেন, বাক্সের বাইরের একটা কথাও না।
 <!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ছাত্র ভর্তি ফরম</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap');
@@ -11,7 +12,8 @@ button{border:0;border-radius:7px;background:#125b3c;color:#fff;padding:8px 13px
 .formtitle{display:inline-block;background:#125b3c;color:#fff;padding:3px 26px;border-radius:3px;font-weight:700;margin-top:7px}
 .row{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 12px}.three{grid-template-columns:repeat(3,1fr)}.full{grid-column:1/-1}
 .field{display:flex;align-items:end;gap:4px;min-width:0}.field label{font-size:11px;font-weight:600;white-space:nowrap}
-input,select{font:12px 'Hind Siliguri';width:100%;min-width:0;border:0;border-bottom:1px dotted #789080;padding:3px;background:#fbfdfb;outline-color:#7aaf8e}
+input,select,textarea{font:12px 'Hind Siliguri';width:100%;min-width:0;border:0;border-bottom:1px dotted #789080;padding:3px;background:#fbfdfb;outline-color:#7aaf8e}
+textarea{border:1px solid #ccd8cf;height:52px;resize:vertical}
 .section{background:#eaf3ec;border-left:4px solid #125b3c;padding:3px 7px;margin:9px 0 6px;font-size:12px;font-weight:700;color:#073b29}
 .photoGrid{display:grid;grid-template-columns:1fr 105px;gap:10px}.preview{height:105px;border:1px dashed #8ba092;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;color:#718277;overflow:hidden;background:#f8fbf9}
 .preview img{width:100%;height:100%;object-fit:contain}input[type=file]{font-size:10px;border:0}
@@ -22,12 +24,8 @@ input,select{font:12px 'Hind Siliguri';width:100%;min-width:0;border:0;border-bo
 @media(max-width:700px){.row,.three{grid-template-columns:1fr}.bigname{font-size:23px}.photoGrid{grid-template-columns:1fr 90px}}
 @media print{@page{size:A4;margin:6mm}body{background:#fff}.actions,.panel,.noPrint{display:none!important}.wrap{margin:0;padding:0;max-width:none}
 .sheet{border:0;padding:0}.bigname{font-size:24px}.smallname{font-size:13px}.section{margin:5px 0 3px;padding:2px 6px;font-size:10px}
-.field label{font-size:9px}input,select{font-size:9px;padding:1px}.row{gap:3px 9px}.preview{height:72px}.sigbox{height:38px}.masthead{padding:5px}}
+.field label{font-size:9px}input,select{font-size:9px;padding:1px}.row{gap:3px 9px}.preview{height:72px}.sigbox{height:38px}.masthead{padding:5px}textarea{height:34px;font-size:9px}}
 </style></head><body><div class="wrap">
-<div class="actions"><button onclick="newForm()">নতুন ফরম</button><button onclick="saveForm()">তথ্য সংরক্ষণ</button>
-<button class="gold" onclick="window.print()">PDF ডাউনলোড / প্রিন্ট</button><button class="alt" onclick="backup()">ব্যাকআপ ডাউনলোড</button>
-<button class="alt" onclick="restore.click()">ব্যাকআপ ফেরত নিন</button><input hidden id="restore" type="file" accept=".json" onchange="restoreData(event)"></div>
-
 <main class="sheet"><div class="masthead"><div class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
 <div class="bigname">বড়াইল আল-জামিয়াতুল কুরআনিয়া</div><div class="smallname">কওমী ও এতিমখানা মাদ্রাসা</div>
 <div class="addr">বড়াইল, নান্দাইল, ময়মনসিংহ</div><div><span class="formtitle">ছাত্র ভর্তি ফরম</span></div></div>
@@ -92,7 +90,13 @@ input,select{font:12px 'Hind Siliguri';width:100%;min-width:0;border:0;border-bo
 <div class="field"><label>ভর্তি অনুমোদন:</label><input id="approval"></div>
 <div class="field"><label>রেজিস্টার নং:</label><input id="register"></div>
 <div class="field"><label>অফিস মন্তব্য:</label><input id="office"></div></div>
+
+<div class="section">৫। নোট</div><textarea id="note" placeholder="নোট লিখুন"></textarea>
 </main>
+
+<div class="actions"><button onclick="newForm()">নতুন ফরম</button><button onclick="saveForm()">তথ্য সংরক্ষণ</button>
+<button class="gold" onclick="window.print()">PDF ডাউনলোড / প্রিন্ট</button><button class="alt" onclick="backup()">ব্যাকআপ ডাউনলোড</button>
+<button class="alt" onclick="restore.click()">ব্যাকআপ ফেরত নিন</button><input hidden id="restore" type="file" accept=".json" onchange="restoreData(event)"></div>
 
 <section class="panel"><h2>সংরক্ষিত ভর্তি তালিকা · মোট: <span id="count">০</span> জন</h2>
 <div class="field"><label>নাম খুঁজুন (বাংলা/English):</label><input id="search" oninput="refresh()" placeholder="নাম লিখুন"></div>
@@ -101,7 +105,7 @@ input,select{font:12px 'Hind Siliguri';width:100%;min-width:0;border:0;border-bo
 </div>
 <script>
 const KEY='borail_admission_v4';
-const fields=['formNo','onlineNo','admissionNo','year','date','class','name','nameEn','father','mother','dob','age','birth','blood','phone','village','post','union','upazila','district','division','address','guardian','relation','gphone','gid','emergency','residence','previous','previousAddr','previousClass','certificate','nurani','nazera','hifz','bangla','english','math','total','comment','result','approval','register','office'];
+const fields=['formNo','onlineNo','admissionNo','year','date','class','name','nameEn','father','mother','dob','age','birth','blood','phone','village','post','union','upazila','district','division','address','guardian','relation','gphone','gid','emergency','residence','previous','previousAddr','previousClass','certificate','nurani','nazera','hifz','bangla','english','math','total','comment','result','approval','register','office','note'];
 let data=JSON.parse(localStorage.getItem(KEY)||'[]'),active=null,imgs={};
 const el=id=>document.getElementById(id),pad=n=>String(n).padStart(4,'0');
 function safe(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
@@ -130,4 +134,10 @@ function restoreData(e){let f=e.target.files[0];if(!f)return;let r=new FileReade
 let m=new Map(data.map(x=>[x.id,x]));o.forEach(x=>m.set(x.id,x));data=[...m.values()];localStorage.setItem(KEY,JSON.stringify(data));refresh();alert('ব্যাকআপ ফিরিয়ে আনা হয়েছে।')}catch(_){alert('ব্যাকআপ ফাইল সঠিক নয়।')}};r.readAsText(f)}
 newForm();refresh();
 </script></body></html>
-বসানো হইলে ওয়েবসাইটটা খুইলা ছবি পাঠাইয়েন হুজুর, নামের বড়-ছোটটা ঠিকমতো আসছে কিনা দেইখা দিমু।
+বসানোর সময় এই তিনটা খেয়াল রাইখেন হুজুর:
+
+1. পুরানো কোড *Ctrl + A* দিয়া পুরা মুইছা তারপর বসাইবেন
+2. প্রথম লাইন যেন `<!doctype html>` হয়, তার উপরে যেন কিচ্ছু না থাকে
+3. *Commit changes* চাপ দিতে ভুইলেন না, ঐটা না দিলে মোবাইলে পুরানোটাই দেখাইবো
+
+হইলে মোবাইলে খুইলা ছবি পাঠাইয়েন।
