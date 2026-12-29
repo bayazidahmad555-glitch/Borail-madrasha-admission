@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ভর্তি ফরম | বড়াইল আল-জামিয়াতুল কুরআনিয়া</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+:root{--green:#12633f;--deep:#083d2a;--gold:#c99a36;--line:#a9b8ae}
+*{box-sizing:border-box}
+body{margin:0;background:#e9efeb;color:#17251d;font-family:'Hind Siliguri',Arial,sans-serif}
+.toolbar{max-width:900px;margin:18px auto 10px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+button{border:0;border-radius:8px;padding:10px 18px;font:600 15px inherit;cursor:pointer;background:var(--green);color:white}
+button.secondary{background:#52645a}
+.sheet{width:210mm;min-height:297mm;margin:0 auto 24px;background:white;padding:12mm 13mm 10mm;box-shadow:0 5px 24px #173c2b22;position:relative}
+.masthead{border:2px solid var(--green);padding:10px 12px 8px;text-align:center;position:relative;background:linear-gradient(white,#f7fbf8)}
+.masthead:after{content:"";position:absolute;left:7px;right:7px;bottom:5px;border-bottom:1px solid var(--gold)}
+.bismillah{font-size:13px;color:var(--green);font-weight:600}
+h1{font-size:22px;line-height:1.35;color:var(--deep);margin:3px 0 1px;font-weight:700}
+.address{font-size:13px;color:#43564a}
+.formtitle{display:inline-block;margin:11px auto 8px;background:var(--green);color:#fff;padding:4px 28px;border-radius:3px;font-size:17px;font-weight:700;letter-spacing:.3px}
+.topline{display:flex;justify-content:space-between;align-items:center;font-size:13px;margin:2px 0 8px}
+.field{display:flex;align-items:end;gap:5px;min-width:0}
+.field label{white-space:nowrap;font-weight:600;font-size:12px}
+.field input,.field select{font:12px 'Hind Siliguri',sans-serif;border:0;border-bottom:1px dotted #687b6e;outline:0;min-width:0;flex:1;padding:1px 3px;background:transparent;color:#17251d}
+input::placeholder{color:#a5afa8}
+.section{margin:8px 0 5px;background:#edf5ef;border-left:4px solid var(--green);padding:3px 8px;color:var(--deep);font-weight:700;font-size:13px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:7px 14px}
+.grid.three{grid-template-columns:1fr 1fr 1fr}
+.full{grid-column:1/-1}
+.photoarea{display:grid;grid-template-columns:1fr 31mm;gap:10px}
+.photo{height:37mm;border:1px dashed #81958a;display:flex;align-items:center;justify-content:center;text-align:center;color:#728178;font-size:11px;overflow:hidden;background:#fafcfb}
+.photo img{width:100%;height:100%;object-fit:cover}
+.inlinechoices{display:flex;gap:13px;align-items:center;font-size:12px}
+.inlinechoices label{display:flex;gap:4px;align-items:center}
+.inlinechoices input{accent-color:var(--green)}
+.addressbox{border:1px dotted #a9b8ae;height:13mm;margin-top:3px}
+.declaration{font-size:11px;line-height:1.55;text-align:justify;margin:9px 0 8px;padding:6px 8px;background:#fafcfb;border:1px solid #dce6df}
+.signatures{display:grid;grid-template-columns:1fr 1fr 1fr;gap:15px;margin-top:13px}
+.sig{text-align:center;font-size:11px}
+.sigline{height:17mm;border-bottom:1px solid #65766b;margin-bottom:4px;position:relative}
+.sigline canvas{width:100%;height:100%;touch-action:none;display:block}
+.sig small{color:#53665a}
+.office{margin-top:12px;border:1px solid #9eb1a4;padding:6px 8px}
+.officehead{font-size:12px;font-weight:700;color:var(--deep);margin-bottom:6px}
+.officegrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.seal{height:20mm;border:1px dashed #a9b8ae;display:flex;align-items:center;justify-content:center;color:#85948a;font-size:11px}
+.foot{border-top:1px solid var(--gold);margin-top:9px;padding-top:4px;text-align:center;color:#65766b;font-size:10px}
+@media print{
+ @page{size:A4;margin:0}
+ body{background:white}
+ .toolbar{display:none}
+ .sheet{margin:0;width:210mm;min-height:297mm;box-shadow:none;padding:10mm 12mm 8mm;page-break-after:avoid}
+ input,select{color:#111!important}
+}
+</style>
+</head>
+<body>
+<div class="toolbar">
+ <button onclick="window.print()">PDF ডাউনলোড / প্রিন্ট করুন</button>
+ <button class="secondary" onclick="clearForm()">ফরম খালি করুন</button>
+</div>
+<main class="sheet">
+ <header class="masthead">
+  <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+  <h1>বড়াইল আল-জামিয়াতুল কুরআনিয়া কওমী ও এতিমখানা মাদ্রাসা</h1>
+  <div class="address">বড়াইল, নান্দাইল, ময়মনসিংহ</div>
+ </header>
+ <div style="text-align:center"><div class="formtitle">ছাত্র ভর্তি ফরম</div></div>
+ <div class="topline">
+  <div class="field" style="width:45%"><label>ফরম নং:</label><input placeholder="........................"></div>
+  <div class="field" style="width:45%"><label>ভর্তি নম্বর:</label><input placeholder="........................"></div>
+ </div>
+ <div class="photoarea">
+  <div>
+   <div class="grid">
+    <div class="field"><label>ভর্তির তারিখ:</label><input type="text" placeholder="দিন / মাস / বছর"></div>
+    <div class="field"><label>শিক্ষাবর্ষ:</label><input placeholder="...................."></div>
+    <div class="field"><label>ভর্তিচ্ছু শ্রেণি:</label><input placeholder="...................."></div>
+    <div class="field"><label>শাখা/বিভাগ:</label><input placeholder="...................."></div>
+   </div>
+  </div>
+  <div>
+   <div class="photo" id="photoBox">ছাত্রের ছবি<br>৩৫ × ৪৫ মিমি</div>
+   <input id="photoInput" type="file" accept="image/*" style="font-size:9px;width:100%;margin-top:3px">
+  </div>
+ </div>
+ <div class="section">১। ছাত্রের ব্যক্তিগত তথ্য</div>
+ <div class="grid">
+  <div class="field full"><label>ছাত্রের পূর্ণ নাম:</label><input></div>
+  <div class="field"><label>পিতার নাম:</label><input></div>
+  <div class="field"><label>মাতার নাম:</label><input></div>
+  <div class="field"><label>জন্ম তারিখ:</label><input placeholder="দিন / মাস / বছর"></div>
+  <div class="field"><label>জন্ম নিবন্ধন নং:</label><input></div>
+  <div class="field"><label>জাতীয় পরিচয়পত্র (যদি থাকে):</label><input></div>
+  <div class="field"><label>মোবাইল নম্বর:</label><input type="tel"></div>
+  <div class="field"><label>রক্তের গ্রুপ (যদি জানা থাকে):</label><input></div>
+  <div class="field"><label>জাতীয়তা:</label><input value="বাংলাদেশি"></div>
+  <div class="field"><label>জন্মস্থান:</label><input></div>
+ </div>
+ <div class="section">২। ঠিকানা ও অভিভাবকের তথ্য</div>
+ <div class="grid">
+  <div class="field"><label>গ্রাম:</label><input></div>
+  <div class="field"><label>ডাকঘর:</label><input></div>
+  <div class="field"><label>ইউনিয়ন:</label><input></div>
+  <div class="field"><label>উপজেলা:</label><input></div>
+  <div class="field"><label>জেলা:</label><input></div>
+  <div class="field"><label>অভিভাবকের মোবাইল:</label><input type="tel"></div>
+  <div class="field"><label>অভিভাবকের নাম:</label><input></div>
+  <div class="field"><label>সম্পর্ক:</label><input placeholder="পিতা / মাতা / অন্যান্য"></div>
+ </div>
+ <div class="field" style="margin-top:7px"><label>বর্তমান ও স্থায়ী ঠিকানা (প্রযোজ্য হলে):</label><input></div>
+ <div class="section">৩। পূর্বের শিক্ষাগত তথ্য</div>
+ <div class="grid">
+  <div class="field"><label>পূর্বে যে মাদ্রাসায় পড়েছে:</label><input></div>
+  <div class="field"><label>সর্বশেষ জামাত/শ্রেণি:</label><input></div>
+  <div class="field"><label>পূর্বের মাদ্রাসার ঠিকানা:</label><input></div>
+  <div class="field"><label>ছাড়পত্র/সনদ (যদি থাকে):</label><div class="inlinechoices"><label><input type="checkbox"> আছে</label><label><input type="checkbox"> নেই</label></div></div>
+ </div>
+ <div class="section">৪। আবাসিক সংক্রান্ত তথ্য</div>
+ <div class="grid three">
+  <div class="field"><label>ভর্তির ধরন:</label><div class="inlinechoices"><label><input type="checkbox"> আবাসিক</label><label><input type="checkbox"> অনাবাসিক</label></div></div>
+  <div class="field"><label>জরুরি যোগাযোগ:</label><input></div>
+  <div class="field"><label>বিশেষ তথ্য:</label><input></div>
+ </div>
+ <div class="declaration"><b>অঙ্গীকারনামা:</b> আমি ঘোষণা করছি যে, উপরোক্ত তথ্য আমার জানা মতে সঠিক। মাদ্রাসার নিয়ম-কানুন মেনে চলব এবং ছাত্রকে নিয়মিত পাঠদানের জন্য পাঠাব। কোনো তথ্য ভুল প্রমাণিত হলে মাদ্রাসা কর্তৃপক্ষের সিদ্ধান্ত মেনে নিতে বাধ্য থাকব।</div>
+ <div class="signatures">
+  <div class="sig"><div class="sigline"><canvas id="studentSign"></canvas></div>ছাত্রের স্বাক্ষর</div>
+  <div class="sig"><div class="sigline"><canvas id="guardianSign"></canvas></div>অভিভাবকের স্বাক্ষর</div>
+  <div class="sig"><div class="sigline"><canvas id="directorSign"></canvas></div>মুহতামিম সাহেবের স্বাক্ষর</div>
+ </div>
+ <div class="office">
+  <div class="officehead">শুধুমাত্র মাদ্রাসা অফিসের ব্যবহারের জন্য</div>
+  <div class="officegrid">
+   <div class="field"><label>ভর্তি অনুমোদন:</label><input></div>
+   <div class="field"><label>রেজিস্টার নং:</label><input></div>
+   <div class="seal">মাদ্রাসার সিল</div>
+  </div>
+ </div>
+ <div class="foot">আল্লাহ আমাদের সন্তানদের দ্বীনি ও নৈতিক শিক্ষায় শিক্ষিত করুন।</div>
+</main>
+<script>
+const photoInput=document.getElementById('photoInput');
+photoInput.addEventListener('change',e=>{
+ const f=e.target.files[0]; if(!f)return;
+ const reader=new FileReader(); reader.onload=ev=>{
+  document.getElementById('photoBox').innerHTML='';
+  const img=document.createElement('img'); img.src=ev.target.result;
+  document.getElementById('photoBox').appendChild(img);
+ }; reader.readAsDataURL(f);
+});
+function setupSignature(id){
+ const c=document.getElementById(id),ctx=c.getContext('2d');
+ function size(){const r=c.getBoundingClientRect();const d=window.devicePixelRatio||1;c.width=r.width*d;c.height=r.height*d;ctx.scale(d,d);ctx.lineWidth=1.6;ctx.lineCap='round';ctx.strokeStyle='#173d2b'}
+ size();let drawing=false;
+ function pos(e){const r=c.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]}
+ c.addEventListener('pointerdown',e=>{drawing=true;c.setPointerCapture(e.pointerId);const p=pos(e);ctx.beginPath();ctx.moveTo(...p)});
+ c.addEventListener('pointermove',e=>{if(!drawing)return;const p=pos(e);ctx.lineTo(...p);ctx.stroke()});
+ c.addEventListener('pointerup',()=>drawing=false);c.addEventListener('pointercancel',()=>drawing=false);
+}
+['studentSign','guardianSign','directorSign'].forEach(setupSignature);
+function clearForm(){
+ if(confirm('সব তথ্য মুছে ফরমটি নতুন করে শুরু করবেন?')) location.reload();
+}
+</script>
+</body>
+</html>
