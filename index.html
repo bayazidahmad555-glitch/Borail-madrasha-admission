@@ -136,6 +136,3 @@ function restoreData(e){let f=e.target.files[0];if(!f)return;let r=new FileReade
 let m=new Map(data.map(x=>[x.id,x]));o.forEach(x=>m.set(x.id,x));data=[...m.values()];localStorage.setItem(KEY,JSON.stringify(data));refresh();alert('ব্যাকআপ ফিরিয়ে আনা হয়েছে।')}catch(_){alert('ব্যাকআপ ফাইল সঠিক নয়।')}};r.readAsText(f)}
 newForm();refresh();
 </script></body></html>
-আগের মতোই বসাইবেন হুজুর: কলম ✏️, *Ctrl + A*, *Ctrl + V*, *Commit changes*।
-
-তারপর ওয়েবসাইট খুইলা PDF বানাইয়া ছবি পাঠাইয়েন, সবুজ রংটা আসছে কিনা দেখি।
